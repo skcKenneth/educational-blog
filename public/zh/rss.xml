@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Kenneth Cheng — 教育網誌</title>
+    <link>https://skckenneth.github.io/educational-blog/zh/writing/</link>
+    <description>數學導讀、教學設計與課堂案例。</description>
+    <language>zh-Hant</language>
+    <atom:link href="https://skckenneth.github.io/educational-blog/zh/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>擬合得好之後，下一個量度甚麼？</title>
+      <link>https://skckenneth.github.io/educational-blog/zh/writing/after-a-good-fit-what-to-measure/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/zh/writing/after-a-good-fit-what-to-measure/</guid>
+      <description>當多組參數都能擬合觀測，下一步未必是換一個最佳化器，而是找出能分辨解釋的新量度。</description>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+      <category>data-ai</category>
+      <category>mathematical-thinking</category>
+      <category>teaching-research-practice</category>
+    </item>
+    <item>
+      <title>先選問題，再選分數</title>
+      <link>https://skckenneth.github.io/educational-blog/zh/writing/choose-the-question-before-the-score/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/zh/writing/choose-the-question-before-the-score/</guid>
+      <description>誤差小或平均表現改善，都只回答各自的問題。到達時間與最弱群組的可靠性，需要直接對應的檢查。</description>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+      <category>risk-decisions</category>
+      <category>cities-engineering</category>
+      <category>data-ai</category>
+    </item>
+    <item>
+      <title>留下那個改變問題的結果</title>
+      <link>https://skckenneth.github.io/educational-blog/zh/writing/keep-the-result-that-changes-the-question/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/zh/writing/keep-the-result-that-changes-the-question/</guid>
+      <description>檢查失敗可以收窄研究能回答的問題。兩項已發布數值研究說明，為何後來的發現不能抹去原本的失敗。</description>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+      <category>teaching-research-practice</category>
+      <category>computation-code</category>
+      <category>risk-decisions</category>
+    </item>
+    <item>
+      <title>經得起分佈轉移的決策</title>
+      <link>https://skckenneth.github.io/educational-blog/zh/writing/a-decision-that-survives-the-shift/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/zh/writing/a-decision-that-survives-the-shift/</guid>
+      <description>分佈穩健最佳化追問：當機率模型只屬近似已知時，哪一個決策仍能維持可接受的表現？</description>
+      <pubDate>Thu, 16 Jul 2026 00:00:00 GMT</pubDate>
+      <category>risk-decisions</category>
+    </item>
+    <item>
+      <title>從開放問題走到可重現模型</title>
+      <link>https://skckenneth.github.io/educational-blog/zh/writing/modeling-workflow/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/zh/writing/modeling-workflow/</guid>
+      <description>一套精簡流程，把假設、模型選擇、計算、驗證、限制與溝通串連起來。</description>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <category>teaching-research-practice</category>
+    </item>
+    <item>
+      <title>如何謹慎解讀一項空間登革熱實驗</title>
+      <link>https://skckenneth.github.io/educational-blog/zh/writing/climate-driven-dengue/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/zh/writing/climate-driven-dengue/</guid>
+      <description>說明一個合成反應—擴散實驗，對氣候敏感傳播機制可以告訴我們甚麼，以及不能支持哪些結論。</description>
+      <pubDate>Fri, 26 Dec 2025 00:00:00 GMT</pubDate>
+      <category>life-environment</category>
+      <category>risk-decisions</category>
+    </item>
+    <item>
+      <title>插值時，不要遺失問題原來的形狀</title>
+      <link>https://skckenneth.github.io/educational-blog/zh/writing/interpolation-guide/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/zh/writing/interpolation-guide/</guid>
+      <description>把多項式插值、Chebyshev 節點與 Gibbs 現象連接起來的主題導讀。</description>
+      <pubDate>Sun, 21 Jul 2024 00:00:00 GMT</pubDate>
+      <category>computation-code</category>
+    </item>
+  </channel>
+</rss>

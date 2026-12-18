@@ -1,0 +1,37 @@
+slug,site,status,type,title_en,title_zh,reading_goal
+after-a-good-fit-what-to-measure,educational-blog,current,Teaching Notes,"After a Good Fit, What Should We Measure?",擬合得好之後，下一個量度甚麼？,教讀者由擬合結果選擇新觀測
+choose-the-question-before-the-score,educational-blog,current,Teaching Notes,Choose the Question Before the Score,先選問題，再選分數,用兩個研究案例教讀者選評估準則
+keep-the-result-that-changes-the-question,educational-blog,current,Teaching Notes,Keep the Result That Changes the Question,留下那個改變問題的結果,從失敗對照示範如何改寫研究問題
+a-decision-that-survives-the-shift,educational-blog,current,Technical Tutorials,A Decision That Survives the Shift,經得起分佈轉移的決策,用容量例子導讀分布穩健優化
+modeling-workflow,educational-blog,current,Teaching Notes,From Open Question to Reproducible Model,從開放問題走到可重現模型,提供建模流程與重現檢查清單
+2026-01-14-blog-post-3,educational-blog,archive,Technical Tutorials,The Geometry of War: Modeling the Primarch Duel with Newtonian Physics and Stochastic Control,戰爭幾何學：用牛頓物理與隨機控制模擬 Primarch 決鬥,用虛構對戰示範牛頓力學與隨機過程
+climate-driven-dengue,educational-blog,current,Research Notes,Reading a Spatial Dengue Experiment Carefully,如何謹慎解讀一項空間登革熱實驗,導讀合成登革熱實驗的證據界限
+2025-12-18-blog-post-3,educational-blog,archive,Mathematical Curiosities,When Swarms Outsmart Geniuses,當群體比天才更聰明,導讀群體式啟發搜尋
+2025-12-07-blog-post-1,educational-blog,archive,Mathematical Curiosities,Why 'Good Enough' is the New Perfect: An Introduction to Heuristics,為何「足夠好」成為新的完美：啟發式方法導論,用日常例子導入啟發式方法
+2025-12-07-blog-post-2,educational-blog,archive,Mathematical Curiosities,Climbing Invisible Mountains: Heuristics on Fitness Landscapes,攀越看不見的山：適應度地景上的啟發式方法,用適應度地形講解局部搜尋
+2024-12-27-blog-post-8,educational-blog,archive,Technical Tutorials,Blog Post Series of Numerical Analysis 4: Interpolation Beyond Polynomials,數值分析系列四：超越多項式的插值,導讀非多項式插值法
+2025-01-05-blog-post-1,educational-blog,archive,Technical Tutorials,Blog Post Series of Numerical Analysis 5: High-Dimensional Interpolation,數值分析系列（五）：高維插值,導讀高維插值法
+2024-12-26-blog-post-5,educational-blog,archive,Technical Tutorials,Blog Post Series of Numerical Analysis 1: Advanced Topics in Scientific Computing,數值分析系列一：進階科學計算主題,整理科學計算的基本問題
+2024-12-26-blog-post-6,educational-blog,archive,Technical Tutorials,Blog Post Series of Numerical Analysis 2: Advanced Eigenvalue Methods and Applications,數值分析系列二：進階特徵值方法與應用,講解進階特徵值計算法
+2024-12-27-blog-post-7,educational-blog,archive,Technical Tutorials,Blog Post Series of Numerical Analysis 3: Iterative Methods for Large Linear Systems,數值分析系列（三）：大型線性系統的迭代法,導讀線性系統的迭代法
+2024-12-14-blog-post-3,educational-blog,archive,Research Notes,The Environmental Footprint of High-Powered Computing: Challenges and Solutions for a Sustainable Digital Future,高效能運算的環境足跡：由工作量到能源、碳、水與硬件,以競賽題示範高效能運算環境成本分析
+2024-12-09-blog-post-2,educational-blog,archive,Research Notes,The Hidden Carbon Footprint of Household Plastic Recycling,家居塑膠回收隱藏的碳足跡,以競賽題示範塑膠回收評估
+2024-12-07-blog-post-1,educational-blog,archive,Research Notes,Beyond the Surface: A Deep Dive into Nearshore Wave Height Measurement at HKUST,海面之下：HKUST 近岸波高的間接量度,以競賽題示範浪高量度器材選擇
+2024-10-27-blog-post-1,educational-blog,archive,Research Notes,Lost and Found: An Archimedean Spiral Approach for Lost Object Recovery,失而復得：Archimedean 螺旋與失物搜尋路徑,以尋物情境講解螺線搜尋
+2024-09-30-blog-post-6,educational-blog,archive,Research Notes,Building and Optimizing a Trading Strategy using Python,用 Python 建立交易策略：由訊號到無偏回測,示範用 Python 解交易策略競賽題
+2024-09-29-blog-post-5,educational-blog,archive,Research Notes,"Lake Mead's Water Crisis: Drought, Climate Change, and Innovative Solutions",Lake Mead 水危機：由水量守恆到情景預測,逐步示範湖泊水位時間序列建模
+2024-09-28-blog-post-4,educational-blog,archive,Research Notes,Modeling Nature's Recyclers: Fungal Decomposition Dynamics,為自然界回收者建模：真菌分解動力學,以競賽題講解真菌分解過程建模
+2024-09-22-blog-post-3,educational-blog,archive,Research Notes,Storing the Sun,把陽光儲起來：離網住宅的太陽能與電池配置,以競賽題示範太陽能儲能系統選擇
+2024-09-14-blog-post-2,educational-blog,archive,Competition Case Studies,Bottle Battles,膠樽之爭：一次性樽裝水禁售的影響模型,以競賽案例示範禁售瓶裝水的政策分析
+2024-09-08-blog-post-1,educational-blog,archive,Research Notes,Charging Ahead with E-buses,電動巴士上路：由路線能源到十年轉型計劃,以競賽題示範電動巴士的成本與生態比較
+2024-08-31-blog-post-7,educational-blog,archive,Research Notes,Dandelion Spread Analysis and Impact Factors for Other Invasive Species,蒲公英空間擴散與入侵物種影響評分,以競賽題示範蒲公英傳播建模
+2024-08-20-blog-post-5,educational-blog,archive,Research Notes,Modeling Sea Lamprey Population Dynamics,七鰓鰻族群動力學建模,以競賽題示範種群動態建模
+2024-08-21-blog-post-6,educational-blog,archive,Research Notes,CO2 and Global Warming,二氧化碳與全球升溫：由曲線擬合到可靠外推,示範用 Python 擬合二氧化碳與溫度資料
+2024-08-19-blog-post-4,educational-blog,archive,Technical Tutorials,The Hydrographic Data Problem,水深測量資料問題,以水文測量題示範資料處理
+2024-08-18-blog-post-2,educational-blog,archive,Technical Tutorials,The Spread of a Contagious Disease,傳染病擴散的 Logistic 微分方程,依教材習題導入傳染病模型
+2024-08-18-blog-post-3,educational-blog,archive,Mathematical Curiosities,School Busing,校巴路線規劃,以校巴問題導入路線規劃
+2024-08-17-blog-post-1,educational-blog,archive,Mathematical Curiosities,Darts Simulation,飛鏢 Monte Carlo 模擬,依教材習題示範擲鏢模擬
+2024-07-28-blog-post-3,educational-blog,archive,Technical Tutorials,Fitting Models to Data Graphically,以圖形方式把模型擬合到資料,比較曲線擬合與插值的教學示例
+2024-07-24-blog-post-2,educational-blog,archive,Technical Tutorials,Gibbs Phenomenon,Gibbs 現象,講解吉布斯現象
+2024-07-21-blog-post-1,educational-blog,archive,Technical Tutorials,Chebyshev Interpolation,Chebyshev 插值,講解切比雪夫插值
+interpolation-guide,educational-blog,current,Technical Tutorials,Interpolation Without Losing the Shape of the Problem,插值時，不要遺失問題原來的形狀,串連三篇插值導讀

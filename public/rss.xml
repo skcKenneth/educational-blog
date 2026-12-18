@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Kenneth Cheng — Educational Blog</title>
+    <link>https://skckenneth.github.io/educational-blog/writing/</link>
+    <description>Mathematics, lesson ideas and worked examples.</description>
+    <language>en</language>
+    <atom:link href="https://skckenneth.github.io/educational-blog/rss.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>After a Good Fit, What Should We Measure?</title>
+      <link>https://skckenneth.github.io/educational-blog/writing/after-a-good-fit-what-to-measure/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/writing/after-a-good-fit-what-to-measure/</guid>
+      <description>A short note on choosing the next observation when several parameter explanations already fit the data.</description>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+      <category>data-ai</category>
+      <category>mathematical-thinking</category>
+      <category>teaching-research-practice</category>
+    </item>
+    <item>
+      <title>Choose the Question Before the Score</title>
+      <link>https://skckenneth.github.io/educational-blog/writing/choose-the-question-before-the-score/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/writing/choose-the-question-before-the-score/</guid>
+      <description>A small error or an improved average answers only its own question. Event timing and worst-group reliability need their own checks.</description>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+      <category>risk-decisions</category>
+      <category>cities-engineering</category>
+      <category>data-ai</category>
+    </item>
+    <item>
+      <title>Keep the Result That Changes the Question</title>
+      <link>https://skckenneth.github.io/educational-blog/writing/keep-the-result-that-changes-the-question/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/writing/keep-the-result-that-changes-the-question/</guid>
+      <description>A failed check can narrow a useful question. Two published numerical studies show why the original failure must remain visible.</description>
+      <pubDate>Sun, 11 Oct 2026 00:00:00 GMT</pubDate>
+      <category>teaching-research-practice</category>
+      <category>computation-code</category>
+      <category>risk-decisions</category>
+    </item>
+    <item>
+      <title>A Decision That Survives the Shift</title>
+      <link>https://skckenneth.github.io/educational-blog/writing/a-decision-that-survives-the-shift/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/writing/a-decision-that-survives-the-shift/</guid>
+      <description>Distributionally robust optimization asks which decision performs acceptably when the probability model is only approximately known.</description>
+      <pubDate>Thu, 16 Jul 2026 00:00:00 GMT</pubDate>
+      <category>risk-decisions</category>
+    </item>
+    <item>
+      <title>From Open Question to Reproducible Model</title>
+      <link>https://skckenneth.github.io/educational-blog/writing/modeling-workflow/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/writing/modeling-workflow/</guid>
+      <description>A compact workflow for assumptions, model choice, computation, validation, limitations, and communication.</description>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <category>teaching-research-practice</category>
+    </item>
+    <item>
+      <title>Reading a Spatial Dengue Experiment Carefully</title>
+      <link>https://skckenneth.github.io/educational-blog/writing/climate-driven-dengue/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/writing/climate-driven-dengue/</guid>
+      <description>A guide to what a synthetic reaction–diffusion experiment can—and cannot—show about climate-sensitive transmission.</description>
+      <pubDate>Fri, 26 Dec 2025 00:00:00 GMT</pubDate>
+      <category>life-environment</category>
+      <category>risk-decisions</category>
+    </item>
+    <item>
+      <title>Interpolation Without Losing the Shape of the Problem</title>
+      <link>https://skckenneth.github.io/educational-blog/writing/interpolation-guide/</link>
+      <guid isPermaLink="true">https://skckenneth.github.io/writing/interpolation-guide/</guid>
+      <description>A topic guide connecting polynomial interpolation, Chebyshev nodes, and the Gibbs phenomenon.</description>
+      <pubDate>Sun, 21 Jul 2024 00:00:00 GMT</pubDate>
+      <category>computation-code</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,974 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="This is another blog post for the 2023 High School Mathematical Contest in Modeling (HiMCM). By taking a glance at the title, one may understand it is about e-buses. The problem statement in some sense is &quot;easy&quot; to understand, but it is..."><meta name="theme-color" content="#f5f3ed"><link rel="icon" href="/educational-blog/favicon.ico?v=woven-c2" sizes="16x16 32x32 48x48 64x64"><link rel="icon" href="/educational-blog/favicon-32x32.png?v=woven-c2" sizes="32x32" type="image/png"><link rel="icon" href="/educational-blog/favicon.svg?v=woven-c2" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/educational-blog/apple-touch-icon.png?v=woven-c2" sizes="180x180"><meta data-pagefind-filter="type[content]" content="Writing"><meta data-pagefind-filter="search-kind[content]" content="writing"><meta data-pagefind-filter="archived[content]" content="true"><meta data-pagefind-filter="topic[content]" content="computation-code"><link rel="canonical" href="https://skckenneth.github.io/educational-blog/writing/2024-09-08-blog-post-1/"><link rel="alternate" hreflang="en" href="https://skckenneth.github.io/educational-blog/writing/2024-09-08-blog-post-1/"><link rel="alternate" hreflang="zh-Hant" href="https://skckenneth.github.io/educational-blog/zh/writing/2024-09-08-blog-post-1/"><meta property="og:title" content="Charging Ahead with E-buses — Kenneth Cheng"><meta property="og:description" content="This is another blog post for the 2023 High School Mathematical Contest in Modeling (HiMCM). By taking a glance at the title, one may understand it is about e-buses. The problem statement in some sense is &quot;easy&quot; to understand, but it is..."><meta property="og:image" content="https://skckenneth.github.io/research-blog/images/og-reader.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Kenneth Cheng — Mathematics, models, and ideas"><meta property="og:type" content="article"><meta property="og:url" content="https://skckenneth.github.io/educational-blog/writing/2024-09-08-blog-post-1/"><meta property="og:site_name" content="Kenneth Cheng"><meta property="og:locale" content="en_GB"><meta property="article:published_time" content="2024-09-08T00:00:00.000Z"><meta property="article:modified_time" content="2026-07-13T00:00:00.000Z"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Charging Ahead with E-buses"><meta name="twitter:description" content="This is another blog post for the 2023 High School Mathematical Contest in Modeling (HiMCM). By taking a glance at the title, one may understand it is about e-buses. The problem statement in some sense is &quot;easy&quot; to understand, but it is..."><meta name="twitter:image" content="https://skckenneth.github.io/research-blog/images/og-reader.png"><meta name="twitter:image:alt" content="Kenneth Cheng — Mathematics, models, and ideas"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Charging Ahead with E-buses","description":"This is another blog post for the 2023 High School Mathematical Contest in Modeling (HiMCM). By taking a glance at the title, one may understand it is about e-buses. The problem statement in some sense is \"easy\" to understand, but it is...","url":"https://skckenneth.github.io/educational-blog/writing/2024-09-08-blog-post-1/","image":"https://skckenneth.github.io/research-blog/images/og-reader.png","inLanguage":"en","author":{"@type":"Person","name":"Kenneth Cheng","url":"https://skckenneth.github.io/research-portfolio/about/"},"datePublished":"2024-09-08T00:00:00.000Z","dateModified":"2026-07-13T00:00:00.000Z","mainEntityOfPage":"https://skckenneth.github.io/educational-blog/writing/2024-09-08-blog-post-1/"}</script><title>Charging Ahead with E-buses — Kenneth Cheng</title><link rel="stylesheet" href="/educational-blog/_astro/BaseLayout.RtEEHXwi.css"><link rel="stylesheet" href="/educational-blog/_astro/ArticleReader.CsL_npna.css"><link rel="stylesheet" href="/educational-blog/_astro/editorial-cards.CO2ih3ed.css"><link rel="stylesheet" href="/educational-blog/_astro/reader-paths.C_UKHVPH.css"><link rel="stylesheet" href="/educational-blog/_astro/reader.DHJlKZ60.css"><link rel="stylesheet" href="/educational-blog/_astro/reader-concepts.BvyHD6DP.css"><link rel="alternate" type="application/rss+xml" title="Educational Blog · English" href="/educational-blog/rss.xml"><link rel="stylesheet" href="/educational-blog/directory/directory.css"></head><body data-site-refresh="reader-20261011"><a class="skip-link" href="#main">Skip to content</a><header class="site-header kc-head" data-pagefind-ignore>
+<div class="kc-bar">
+<a class="kc-brand" href="/educational-blog/"><img src="/educational-blog/images/kenneth-woven-knot.svg" width="42" height="42" alt=""><span><strong>Educational Blog</strong><small>Kenneth Cheng</small></span></a>
+<a class="kc-home" href="/">All sites</a>
+<button class="menu-button kc-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+<nav class="kc-nav" id="primary-nav" aria-label="Primary"><a href="/educational-blog/writing/">All articles</a><a href="/educational-blog/reading-list/">Reading list</a></nav>
+<a class="kc-search" aria-label="Search this site" title="Search this site" href="/educational-blog/search/"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85"><circle cx="10" cy="10" r="6.8"/><path d="M15 15l6 6"/></svg><span>Search</span></a>
+<a class="kc-lang language-switch" data-language-switch href="/educational-blog/zh/writing/2024-09-08-blog-post-1/" lang="zh-Hant" aria-label="閱讀繁體中文版">中文</a>
+</div></header><main id="main" data-pagefind-body><header class="page-head reader-article-head"><div class="container"><nav class="reader-breadcrumbs" aria-label="Breadcrumb" data-pagefind-ignore><ol><li><a href="/educational-blog/">Home</a></li><li><a href="/educational-blog/writing/">Writing</a></li><li aria-current="page">Charging Ahead with E-buses</li></ol></nav><p class="eyebrow">Research Notes</p><h1 data-pagefind-meta="title">Charging Ahead with E-buses</h1><p class="lead" data-pagefind-meta="description">This is another blog post for the 2023 High School Mathematical Contest in Modeling (HiMCM). By taking a glance at the title, one may understand it is about e-buses. The problem statement in some sense is &quot;easy&quot; to understand, but it is...</p><p class="reader-article-dates"><span>Published <time datetime="2024-09-08T00:00:00.000Z">8 September 2024</time></span><span>Updated <time datetime="2026-07-13T00:00:00.000Z">13 July 2026</time></span><span>19 min read</span></p><div class="reader-article-tools" data-pagefind-ignore><div class="save-article" data-save-article data-article-id="2024-09-08-blog-post-1" data-title="Charging Ahead with E-buses" data-href="/educational-blog/writing/2024-09-08-blog-post-1/" data-locale="en" data-pagefind-ignore data-astro-cid-46qinrn6><button type="button" class="button secondary" aria-pressed="false" disabled data-astro-cid-46qinrn6>Save for later</button><a href="/educational-blog/reading-list/" data-astro-cid-46qinrn6>My reading list</a><span class="small save-status" data-save-status aria-live="polite" data-astro-cid-46qinrn6></span><noscript><span class="small" data-astro-cid-46qinrn6>Saving articles requires JavaScript.</span></noscript></div><script type="module" src="/educational-blog/_astro/SaveArticle.astro_astro_type_script_index_0_lang.DsF5xFwM.js"></script><a href="mailto:sokkincheng@gmail.com?subject=Article%20feedback%3A%20Charging%20Ahead%20with%20E-buses&amp;body=Charging%20Ahead%20with%20E-buses%0Ahttps%3A%2F%2Fskckenneth.github.io%2Fwriting%2F2024-09-08-blog-post-1%2F%0A%0AQuestion%20or%20suggestion%3A%0A">Report an error / ask a question</a><button class="button secondary reader-print-button" type="button" data-reader-print data-print-url="https://skckenneth.github.io/educational-blog/writing/2024-09-08-blog-post-1/" disabled>Print / save PDF</button><script type="module" src="/educational-blog/_astro/ReaderPrint.astro_astro_type_script_index_0_lang.Dt_8eBr8.js"></script></div><p class="reader-print-url" data-pagefind-ignore>Article URL: <a href="https://skckenneth.github.io/educational-blog/writing/2024-09-08-blog-post-1/">https://skckenneth.github.io/writing/2024-09-08-blog-post-1/</a></p><section class="reading-position" data-reading-position data-article-id="2024-09-08-blog-post-1" data-locale="en" data-headings="[{&quot;depth&quot;:2,&quot;slug&quot;:&quot;requirements&quot;,&quot;text&quot;:&quot;Requirements&quot;},{&quot;depth&quot;:3,&quot;slug&quot;:&quot;modeling-the-ecological-impact-of-e-buses&quot;,&quot;text&quot;:&quot;Modeling the Ecological Impact of E-buses&quot;},{&quot;depth&quot;:3,&quot;slug&quot;:&quot;modeling-the-financial-implications-of-e-buses&quot;,&quot;text&quot;:&quot;Modeling the Financial Implications of E-buses&quot;},{&quot;depth&quot;:3,&quot;slug&quot;:&quot;modeling-the-transition-to-an-all-electric-fleet&quot;,&quot;text&quot;:&quot;Modeling the Transition to an All-Electric Fleet&quot;},{&quot;depth&quot;:2,&quot;slug&quot;:&quot;ecological-impact-of-transitioning-to-e-buses&quot;,&quot;text&quot;:&quot;Ecological Impact of Transitioning to E-buses&quot;},{&quot;depth&quot;:2,&quot;slug&quot;:&quot;financial-implications-of-transitioning-to-e-buses&quot;,&quot;text&quot;:&quot;Financial Implications of Transitioning to E-buses&quot;},{&quot;depth&quot;:2,&quot;slug&quot;:&quot;transitioning-to-an-all-electric-fleet&quot;,&quot;text&quot;:&quot;Transitioning to an All-Electric Fleet&quot;}]" data-sections="[]" data-outline="d1bd228d" data-pagefind-ignore aria-label="Reading position"><p data-position-message>Your reading position stays in this browser, separately from your saved reading list.</p><div class="reading-position-actions"><button class="button secondary" type="button" data-position-continue hidden>Continue from last section</button><button class="button secondary" type="button" data-position-clear hidden>Clear this position</button></div><p class="small" data-position-storage role="status"></p><p class="small" data-position-status role="status"></p></section><script type="module" src="/educational-blog/_astro/ReadingPosition.astro_astro_type_script_index_0_lang.B4eAdCUN.js"></script></div></header><div class="container reader-layout" data-article-reader data-locale="en"><aside class="reader-aside" data-pagefind-ignore><nav class="reader-desktop-toc" aria-label="On this page"><p class="reader-toc-title">On this page</p><ol><li><a href="#requirements">Requirements</a></li><li class="reader-toc-nested"><a href="#modeling-the-ecological-impact-of-e-buses">Modeling the Ecological Impact of E-buses</a></li><li class="reader-toc-nested"><a href="#modeling-the-financial-implications-of-e-buses">Modeling the Financial Implications of E-buses</a></li><li class="reader-toc-nested"><a href="#modeling-the-transition-to-an-all-electric-fleet">Modeling the Transition to an All-Electric Fleet</a></li><li><a href="#ecological-impact-of-transitioning-to-e-buses">Ecological Impact of Transitioning to E-buses</a></li><li><a href="#financial-implications-of-transitioning-to-e-buses">Financial Implications of Transitioning to E-buses</a></li><li><a href="#transitioning-to-an-all-electric-fleet">Transitioning to an All-Electric Fleet</a></li></ol></nav><div class="reader-aside-meta"><p class="reader-toc-title">Topics</p><div class="reader-topic-links"><a href="/educational-blog/topics/computation-code/">Computation &amp; code</a></div><p class="small">Evidence record<br><strong>hi-mcm2023</strong><br>Technical materials are maintained privately.</p><p class="small">Original Markdown<br><code>_posts/2024-09-08-blog-post-1.md</code></p></div></aside><div class="reader-main"><details class="reader-mobile-toc" data-pagefind-ignore><summary>On this page <span>4 sections</span></summary><nav aria-label="Article sections"><ol><li><a href="#requirements">Requirements</a></li><li class="reader-toc-nested"><a href="#modeling-the-ecological-impact-of-e-buses">Modeling the Ecological Impact of E-buses</a></li><li class="reader-toc-nested"><a href="#modeling-the-financial-implications-of-e-buses">Modeling the Financial Implications of E-buses</a></li><li class="reader-toc-nested"><a href="#modeling-the-transition-to-an-all-electric-fleet">Modeling the Transition to an All-Electric Fleet</a></li><li><a href="#ecological-impact-of-transitioning-to-e-buses">Ecological Impact of Transitioning to E-buses</a></li><li><a href="#financial-implications-of-transitioning-to-e-buses">Financial Implications of Transitioning to E-buses</a></li><li><a href="#transitioning-to-an-all-electric-fleet">Transitioning to an All-Electric Fleet</a></li></ol></nav></details><article class="prose reader-prose" lang="en"><aside class="notice" role="note"><strong>Archived note</strong><br>This page is preserved for reference and is no longer actively maintained. Some methods, links, or conclusions may have been superseded.</aside><p>This is another blog post for the 2023 High School Mathematical Contest in Modeling (HiMCM). By taking a glance at the title, one may understand it is about e-buses. The problem statement in some sense is “easy” to understand, but it is not easy to solve appropriately. The problem statement is as follows:</p>
+<h1 id="problem-background"><strong>Problem Background</strong></h1>
+<p>The proliferation of <strong>electronic buses (e-buses)</strong> in cities across the globe represents a significant stride toward sustainable urban transport. With the mounting concerns over air pollution and climate change, many cities have been prompted to reconsider their reliance on traditional diesel buses. According to a recent report by Bloomberg New Energy Finance, e-buses are set to dominate the public transit sector, becoming the majority of all buses on the road globally by 2032. China has been particularly noteworthy in this transition, as it is home to most of the world’s e-buses, driven in large part by government policies that prioritize electric vehicles and stringent emission standards. Cities throughout the world (e.g., Bogota, Colombia, New York, USA, and Berlin, Germany) are also making concerted efforts to incorporate e-buses into their fleets, albeit at a more gradual pace.</p>
+<p>E-buses aren’t only environmentally appealing but are also anticipated to be cost-effective in the long run due to falling battery prices and lower operational expenses Governmental incentives, such as the $1.7 billion allocation from the 2023 Bipartisan Infrastructure Law for e-bus projects in the U.S., further bolster e-bus adoption. However, challenges include high initial costs, charging infrastructure development, lengthy charging times, and potential range limitations.</p>
+<h2 id="requirements">Requirements</h2>
+<ol>
+<li>Construct a model to aid cities in understanding the ecological consequences of transitioning to an all-electric bus fleet.
+<ul>
+<li>Identify a metropolitan area with a population of (at least) 500,000 people that does not currently have a fully electric bus fleet. Apply your model to your chosen location.</li>
+</ul>
+</li>
+<li>Money matters. Construct a model that focuses on the financial implications associated with a conversion to e-buses. Your model should factor in potential external funding covering up to 50% of the transition costs.
+<ul>
+<li>Apply your financial model to the same metropolitan area you used in the previous question.</li>
+</ul>
+</li>
+<li>Transportation officials in metropolitan areas are exploring approaches in which they gradually change their fleet from combustion engines buses to electric. Assuming the goal is to have a fully electric fleet no later than 2033, utilize your previously developed models to craft a 10-year roadmap that urban transport authorities can leverage to plan their e-bus fleet updates.
+<ul>
+<li>Apply your models (or new model) to the same metropolitan area you used in the previous question and also apply it to two additional metropolitan areas of your choosing.</li>
+</ul>
+</li>
+</ol>
+<h1 id="analysis"><strong>Analysis</strong></h1>
+<p>The problem statement is quite comprehensive and requires a multi-faceted approach to address the ecological and financial implications of transitioning to an all-electric bus fleet. The problem can be broken down into three main components:</p>
+<h3 id="modeling-the-ecological-impact-of-e-buses"><strong>Modeling the Ecological Impact of E-buses</strong></h3>
+<p>To begin with, we need to construct a model that quantifies the ecological impact of transitioning to an all-electric bus fleet. For this model, we’ll focus on the reduction of <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mi>O</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">CO_2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> emissions as the primary ecological benefit of transitioning to an all-electric bus fleet.</p>
+<p><strong>Key factors to consider:</strong></p>
+<ul>
+<li>Current number of buses</li>
+<li>Average daily mileage per bus</li>
+<li><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mi>O</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">CO_2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> emissions per mile for diesel buses</li>
+<li><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi><msub><mi>O</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">CO_2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0278em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> emissions per mile for e-buses (based on local electricity grid mix)</li>
+<li>Lifespan of buses</li>
+</ul>
+<p>For a more comprehensive analysis, we could also consider:</p>
+<ul>
+<li>Non-linear adoption rate of e-buses</li>
+<li>Improving efficiency of both diesel and e-buses over time</li>
+<li>Changing electricity grid mix (becoming cleaner over time)</li>
+<li>Lifecycle emissions, including manufacturing and disposal</li>
+</ul>
+<h3 id="modeling-the-financial-implications-of-e-buses"><strong>Modeling the Financial Implications of E-buses</strong></h3>
+<p>Equally important, for this model, we’ll consider the costs associated with transitioning to an e-bus fleet, including the possibility of external funding.</p>
+<p><strong>Key factors to consider:</strong></p>
+<ul>
+<li>Cost of diesel buses vs. e-buses</li>
+<li>Operational costs (fuel/electricity, maintenance)</li>
+<li>Infrastructure costs (charging stations)</li>
+<li>External funding (up to <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn></mrow><annotation encoding="application/x-tex">50%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">50</span></span></span></span> of transition costs)</li>
+</ul>
+<p>However, for a comprehensive analysis, we could also consider:</p>
+<ul>
+<li>Non-linear adoption rate of e-buses (as in the ecological model)</li>
+<li>Decreasing costs of e-buses and batteries over time</li>
+<li>Changing fuel/electricity prices</li>
+<li>Infrastructure costs spread over time</li>
+<li>Maintenance cost differences between diesel and e-buses</li>
+</ul>
+<h3 id="modeling-the-transition-to-an-all-electric-fleet"><strong>Modeling the Transition to an All-Electric Fleet</strong></h3>
+<p>Finally, we need to develop a 10-year roadmap for transitioning to an all-electric bus fleet. This roadmap should consider the ecological and financial implications of the transition and provide a detailed plan for urban transport authorities to follow.</p>
+<p><strong>Key factors to consider:</strong></p>
+<ul>
+<li>Non-linear adoption rate using a logistic function, which better reflects real-world adoption patterns.</li>
+<li>Consideration of improving efficiency for both diesel and e-buses over time.</li>
+<li>Incorporation of changing electricity grid mix (becoming cleaner over time).</li>
+<li>Inclusion of lifecycle emissions, including manufacturing and disposal.</li>
+<li>Decreasing costs of e-buses and batteries over time.</li>
+<li>Changing fuel and electricity prices.</li>
+<li>Infrastructure costs spread over the transition period.</li>
+<li>Different maintenance costs for diesel and e-buses.</li>
+</ul>
+<p>Moreover, we consider three cities for our analysis: <strong>New York City, Los Angeles, and Chicago</strong>. One may wonder the reason behind choosing these cities. The reason is simple: these cities are among the most populous cities in the United States, and they have a significant impact on the environment due to their large transportation networks. Therefore, it is crucial to analyze the ecological and financial implications of transitioning to an all-electric bus fleet in these cities.</p>
+<h1 id="solution"><strong>Solution</strong></h1>
+<p>Now, let us delve into the solution to the problem statement. We are going to start by constructing a model to quantify the ecological impact of transitioning to an all-electric bus fleet. For not being too lengthy, we are going to provide the <code>Python</code> code for the model. The code is as follows:</p>
+<h2 id="ecological-impact-of-transitioning-to-e-buses">Ecological Impact of Transitioning to E-buses</h2>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#6A737D"># Import necessary libraries</span></span>
+<span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> numpy </span><span style="color:#F97583">as</span><span style="color:#E1E4E8"> np</span></span>
+<span class="line"><span style="color:#F97583">import</span><span style="color:#E1E4E8"> matplotlib.pyplot </span><span style="color:#F97583">as</span><span style="color:#E1E4E8"> plt</span></span>
+<span class="line"><span style="color:#F97583">from</span><span style="color:#E1E4E8"> scipy.stats </span><span style="color:#F97583">import</span><span style="color:#E1E4E8"> logistic</span></span></code></pre>
+<p>Then we are going to define a class called <code>AdvancedEBusEcologicalModel</code> that will contain the necessary functions to model the ecological impact of transitioning to an all-electric bus fleet. The <code>Advanced</code> here means we consider more factors in order to make the model more comprehensive. The code is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> AdvancedEBusEcologicalModel</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#79B8FF"> __init__</span><span style="color:#E1E4E8">(self, city, population, num_buses, avg_daily_miles,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 initial_diesel_co2_per_mile, initial_ebus_co2_per_mile,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 diesel_efficiency_improvement, ebus_efficiency_improvement,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 grid_cleanliness_improvement, manufacturing_emissions_diesel,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 manufacturing_emissions_ebus, disposal_emissions_diesel,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 disposal_emissions_ebus, bus_lifespan_years):</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.city </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> city</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.population </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> population</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> num_buses</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.avg_daily_miles </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> avg_daily_miles</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_diesel_co2_per_mile </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_diesel_co2_per_mile</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_ebus_co2_per_mile </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_ebus_co2_per_mile</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.diesel_efficiency_improvement </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_efficiency_improvement</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.ebus_efficiency_improvement </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebus_efficiency_improvement</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.grid_cleanliness_improvement </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> grid_cleanliness_improvement</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.manufacturing_emissions_diesel </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> manufacturing_emissions_diesel</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.manufacturing_emissions_ebus </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> manufacturing_emissions_ebus</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.disposal_emissions_diesel </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> disposal_emissions_diesel</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.disposal_emissions_ebus </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> disposal_emissions_ebus</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.bus_lifespan_years </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> bus_lifespan_years</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> adoption_rate</span><span style="color:#E1E4E8">(self, year, transition_midpoint</span><span style="color:#F97583">=</span><span style="color:#79B8FF">5</span><span style="color:#E1E4E8">, transition_steepness</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.8</span><span style="color:#E1E4E8">):</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> logistic.cdf(year, </span><span style="color:#FFAB70">loc</span><span style="color:#F97583">=</span><span style="color:#E1E4E8">transition_midpoint, </span><span style="color:#FFAB70">scale</span><span style="color:#F97583">=</span><span style="color:#79B8FF">1</span><span style="color:#F97583">/</span><span style="color:#E1E4E8">transition_steepness)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> calculate_annual_emissions</span><span style="color:#E1E4E8">(self, year):</span></span>
+<span class="line"><span style="color:#E1E4E8">        percent_electric </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.adoption_rate(year)</span></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_buses </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#E1E4E8"> percent_electric)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebuses </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> percent_electric</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        annual_miles </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.avg_daily_miles </span><span style="color:#F97583">*</span><span style="color:#79B8FF"> 365</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_co2_per_mile </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_diesel_co2_per_mile </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.diesel_efficiency_improvement) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebus_co2_per_mile </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_ebus_co2_per_mile </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.ebus_efficiency_improvement) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.grid_cleanliness_improvement) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_emissions </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> annual_miles </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> diesel_co2_per_mile</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebus_emissions </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebuses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> annual_miles </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> ebus_co2_per_mile</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D">        # Add lifecycle emissions</span></span>
+<span class="line"><span style="color:#E1E4E8">        lifecycle_emissions </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.manufacturing_emissions_diesel </span><span style="color:#F97583">+</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.disposal_emissions_diesel) </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (diesel_buses </span><span style="color:#F97583">/</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.bus_lifespan_years) </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> \</span></span>
+<span class="line"><span style="color:#E1E4E8">                              (</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.manufacturing_emissions_ebus </span><span style="color:#F97583">+</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.disposal_emissions_ebus) </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (ebuses </span><span style="color:#F97583">/</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.bus_lifespan_years)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> diesel_emissions </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> ebus_emissions </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> lifecycle_emissions</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> project_emissions</span><span style="color:#E1E4E8">(self, years):</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> [</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.calculate_annual_emissions(year) </span><span style="color:#F97583">for</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">in</span><span style="color:#79B8FF"> range</span><span style="color:#E1E4E8">(years)]</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> plot_emissions</span><span style="color:#E1E4E8">(self, years):</span></span>
+<span class="line"><span style="color:#E1E4E8">        emissions </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.project_emissions(years)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.figure(</span><span style="color:#FFAB70">figsize</span><span style="color:#F97583">=</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">12</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">6</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.plot(</span><span style="color:#79B8FF">range</span><span style="color:#E1E4E8">(years), emissions)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.title(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Projected Annual CO2 Emissions from Bus Fleet in </span><span style="color:#79B8FF">{self</span><span style="color:#E1E4E8">.city</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.xlabel(</span><span style="color:#9ECBFF">"Years"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.ylabel(</span><span style="color:#9ECBFF">"CO2 Emissions (kg)"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.grid(</span><span style="color:#79B8FF">True</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.show()</span></span></code></pre>
+<p>Then we use Los Angeles as an example to demonstrate how the model works. We define the parameters for each part; however, the <strong>parameters are not real, I just make them up</strong> for the example only. The code is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#6A737D"># Example usage for Los Angeles</span></span>
+<span class="line"><span style="color:#E1E4E8">la_model </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> AdvancedEBusEcologicalModel(</span></span>
+<span class="line"><span style="color:#FFAB70">    city</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">"Los Angeles"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    population</span><span style="color:#F97583">=</span><span style="color:#79B8FF">4_000_000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    num_buses</span><span style="color:#F97583">=</span><span style="color:#79B8FF">2_500</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    avg_daily_miles</span><span style="color:#F97583">=</span><span style="color:#79B8FF">150</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    initial_diesel_co2_per_mile</span><span style="color:#F97583">=</span><span style="color:#79B8FF">2.70</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    initial_ebus_co2_per_mile</span><span style="color:#F97583">=</span><span style="color:#79B8FF">1.40</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    diesel_efficiency_improvement</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.01</span><span style="color:#E1E4E8">,  </span><span style="color:#6A737D"># 1% improvement per year</span></span>
+<span class="line"><span style="color:#FFAB70">    ebus_efficiency_improvement</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.02</span><span style="color:#E1E4E8">,    </span><span style="color:#6A737D"># 2% improvement per year</span></span>
+<span class="line"><span style="color:#FFAB70">    grid_cleanliness_improvement</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.03</span><span style="color:#E1E4E8">,   </span><span style="color:#6A737D"># 3% improvement per year</span></span>
+<span class="line"><span style="color:#FFAB70">    manufacturing_emissions_diesel</span><span style="color:#F97583">=</span><span style="color:#79B8FF">100000</span><span style="color:#E1E4E8">,  </span><span style="color:#6A737D"># kg CO2</span></span>
+<span class="line"><span style="color:#FFAB70">    manufacturing_emissions_ebus</span><span style="color:#F97583">=</span><span style="color:#79B8FF">150000</span><span style="color:#E1E4E8">,    </span><span style="color:#6A737D"># kg CO2</span></span>
+<span class="line"><span style="color:#FFAB70">    disposal_emissions_diesel</span><span style="color:#F97583">=</span><span style="color:#79B8FF">20000</span><span style="color:#E1E4E8">,        </span><span style="color:#6A737D"># kg CO2</span></span>
+<span class="line"><span style="color:#FFAB70">    disposal_emissions_ebus</span><span style="color:#F97583">=</span><span style="color:#79B8FF">30000</span><span style="color:#E1E4E8">,          </span><span style="color:#6A737D"># kg CO2</span></span>
+<span class="line"><span style="color:#FFAB70">    bus_lifespan_years</span><span style="color:#F97583">=</span><span style="color:#79B8FF">12</span></span>
+<span class="line"><span style="color:#E1E4E8">)</span></span></code></pre>
+<p>Then we may initiate the model and print the initial and final annual emissions. The code is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#E1E4E8">la_model.plot_emissions(</span><span style="color:#79B8FF">20</span><span style="color:#E1E4E8">) </span><span style="color:#6A737D"># Project emissions for the next 20 years</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Initial annual emissions: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">la_model.calculate_annual_emissions(</span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">)</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF"> kg CO2"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Final annual emissions: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">la_model.calculate_annual_emissions(</span><span style="color:#79B8FF">19</span><span style="color:#E1E4E8">)</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF"> kg CO2"</span><span style="color:#E1E4E8">)</span></span></code></pre>
+<p>The figure is as follows:</p>
+<span class="small archived-file" style="display:inline-block;max-width:100%;overflow-wrap:anywhere;white-space:normal;padding:.5em 0"><strong>Projected Annual CO2 Emissions from Bus Fleet in Los Angeles</strong> · This file is unavailable on the former public site. <span style="font-family:monospace">skcKenneth.github.io/ScienceProject/HiMCM2023/ProblemB/ProjectedAnnualCO2EmissionsfromBusFleet.png</span></span>
+<p>And the output is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Initial annual emissions: 391,586,906 kg CO2</span></span>
+<span class="line"><span>Final annual emissions: 110,686,062 kg CO2</span></span></code></pre>
+<p>The model is working as expected. The next step is to construct a model that focuses on the financial implications associated with a conversion to e-buses.</p>
+<h2 id="financial-implications-of-transitioning-to-e-buses">Financial Implications of Transitioning to E-buses</h2>
+<p>We also define a class called <code>AdvancedEBusFinancialModel</code> that will contain the necessary functions to model the financial implications of transitioning to an e-bus fleet. The code is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> AdvancedEBusFinancialModel</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#79B8FF"> __init__</span><span style="color:#E1E4E8">(self, city, num_buses, initial_diesel_bus_cost, initial_ebus_cost,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 initial_diesel_fuel_cost, initial_electricity_cost,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 diesel_maintenance_cost, ebus_maintenance_cost,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 charging_infrastructure_cost, external_funding_percent,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 ebus_cost_decrease_rate, battery_cost_decrease_rate,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 diesel_fuel_price_increase_rate, electricity_price_increase_rate):</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.city </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> city</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> num_buses</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_diesel_bus_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_diesel_bus_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_ebus_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_ebus_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_diesel_fuel_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_diesel_fuel_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_electricity_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_electricity_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.diesel_maintenance_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_maintenance_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.ebus_maintenance_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebus_maintenance_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.charging_infrastructure_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> charging_infrastructure_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.external_funding_percent </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> min</span><span style="color:#E1E4E8">(external_funding_percent, </span><span style="color:#79B8FF">0.5</span><span style="color:#E1E4E8">)  </span><span style="color:#6A737D"># Cap at 50%</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.ebus_cost_decrease_rate </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebus_cost_decrease_rate</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.battery_cost_decrease_rate </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> battery_cost_decrease_rate</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.diesel_fuel_price_increase_rate </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_fuel_price_increase_rate</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.electricity_price_increase_rate </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> electricity_price_increase_rate</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> adoption_rate</span><span style="color:#E1E4E8">(self, year, transition_midpoint</span><span style="color:#F97583">=</span><span style="color:#79B8FF">5</span><span style="color:#E1E4E8">, transition_steepness</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.8</span><span style="color:#E1E4E8">):</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> logistic.cdf(year, </span><span style="color:#FFAB70">loc</span><span style="color:#F97583">=</span><span style="color:#E1E4E8">transition_midpoint, </span><span style="color:#FFAB70">scale</span><span style="color:#F97583">=</span><span style="color:#79B8FF">1</span><span style="color:#F97583">/</span><span style="color:#E1E4E8">transition_steepness)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> ebus_cost</span><span style="color:#E1E4E8">(self, year):</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_ebus_cost </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.ebus_cost_decrease_rate) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> \</span></span>
+<span class="line"><span style="color:#E1E4E8">               (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.battery_cost_decrease_rate) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> calculate_transition_cost</span><span style="color:#E1E4E8">(self, year, total_years):</span></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_buses_replaced </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.adoption_rate(year) </span><span style="color:#F97583">-</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.adoption_rate(year </span><span style="color:#F97583">-</span><span style="color:#79B8FF"> 1</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebus_cost </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.ebus_cost(year)</span></span>
+<span class="line"><span style="color:#E1E4E8">        transition_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_buses_replaced </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (ebus_cost </span><span style="color:#F97583">-</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_diesel_bus_cost)</span></span>
+<span class="line"><span style="color:#E1E4E8">        infrastructure_cost </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.charging_infrastructure_cost </span><span style="color:#F97583">/</span><span style="color:#E1E4E8"> total_years  </span><span style="color:#6A737D"># Spread infrastructure cost</span></span>
+<span class="line"><span style="color:#E1E4E8">        total_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> transition_cost </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> infrastructure_cost</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> total_cost </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.external_funding_percent)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> calculate_operational_costs</span><span style="color:#E1E4E8">(self, year):</span></span>
+<span class="line"><span style="color:#E1E4E8">        percent_electric </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.adoption_rate(year)</span></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_buses </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#E1E4E8"> percent_electric)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebuses </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> percent_electric</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_fuel_cost </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_diesel_fuel_cost </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> +</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.diesel_fuel_price_increase_rate) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"><span style="color:#E1E4E8">        electricity_cost </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_electricity_cost </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> +</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.electricity_price_increase_rate) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (diesel_fuel_cost </span><span style="color:#F97583">+</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.diesel_maintenance_cost)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebus_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebuses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (electricity_cost </span><span style="color:#F97583">+</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.ebus_maintenance_cost)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> diesel_cost </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> ebus_cost</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> project_costs</span><span style="color:#E1E4E8">(self, years):</span></span>
+<span class="line"><span style="color:#E1E4E8">        transition_costs </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> [</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.calculate_transition_cost(year, years) </span><span style="color:#F97583">for</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">in</span><span style="color:#79B8FF"> range</span><span style="color:#E1E4E8">(years)]</span></span>
+<span class="line"><span style="color:#E1E4E8">        operational_costs </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> [</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.calculate_operational_costs(year) </span><span style="color:#F97583">for</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">in</span><span style="color:#79B8FF"> range</span><span style="color:#E1E4E8">(years)]</span></span>
+<span class="line"><span style="color:#E1E4E8">        total_costs </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> np.array(transition_costs) </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> np.array(operational_costs)</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> total_costs</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> plot_costs</span><span style="color:#E1E4E8">(self, years):</span></span>
+<span class="line"><span style="color:#E1E4E8">        costs </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.project_costs(years)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.figure(</span><span style="color:#FFAB70">figsize</span><span style="color:#F97583">=</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">12</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">6</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.plot(</span><span style="color:#79B8FF">range</span><span style="color:#E1E4E8">(years), costs)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.title(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Projected Annual Costs for Bus Fleet Transition in </span><span style="color:#79B8FF">{self</span><span style="color:#E1E4E8">.city</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.xlabel(</span><span style="color:#9ECBFF">"Years"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.ylabel(</span><span style="color:#9ECBFF">"Annual Cost ($)"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.grid(</span><span style="color:#79B8FF">True</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.show()</span></span></code></pre>
+<p>We also use Los Angeles as an example to demonstrate how the model works. We define the parameters for each part; however, it is also still the same that the <strong>parameters are not real, I just make them up</strong> for the example only. The code is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#E1E4E8">la_financial_model </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> AdvancedEBusFinancialModel(</span></span>
+<span class="line"><span style="color:#FFAB70">    city</span><span style="color:#F97583">=</span><span style="color:#9ECBFF">"Los Angeles"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    num_buses</span><span style="color:#F97583">=</span><span style="color:#79B8FF">2_500</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    initial_diesel_bus_cost</span><span style="color:#F97583">=</span><span style="color:#79B8FF">500_000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    initial_ebus_cost</span><span style="color:#F97583">=</span><span style="color:#79B8FF">750_000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    initial_diesel_fuel_cost</span><span style="color:#F97583">=</span><span style="color:#79B8FF">50_000</span><span style="color:#E1E4E8">,  </span><span style="color:#6A737D"># per bus per year</span></span>
+<span class="line"><span style="color:#FFAB70">    initial_electricity_cost</span><span style="color:#F97583">=</span><span style="color:#79B8FF">30_000</span><span style="color:#E1E4E8">,  </span><span style="color:#6A737D"># per bus per year</span></span>
+<span class="line"><span style="color:#FFAB70">    diesel_maintenance_cost</span><span style="color:#F97583">=</span><span style="color:#79B8FF">20_000</span><span style="color:#E1E4E8">,   </span><span style="color:#6A737D"># per bus per year</span></span>
+<span class="line"><span style="color:#FFAB70">    ebus_maintenance_cost</span><span style="color:#F97583">=</span><span style="color:#79B8FF">15_000</span><span style="color:#E1E4E8">,     </span><span style="color:#6A737D"># per bus per year</span></span>
+<span class="line"><span style="color:#FFAB70">    charging_infrastructure_cost</span><span style="color:#F97583">=</span><span style="color:#79B8FF">50_000_000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    external_funding_percent</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.4</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#FFAB70">    ebus_cost_decrease_rate</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.03</span><span style="color:#E1E4E8">,     </span><span style="color:#6A737D"># 3% decrease per year</span></span>
+<span class="line"><span style="color:#FFAB70">    battery_cost_decrease_rate</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.05</span><span style="color:#E1E4E8">,  </span><span style="color:#6A737D"># 5% decrease per year</span></span>
+<span class="line"><span style="color:#FFAB70">    diesel_fuel_price_increase_rate</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.02</span><span style="color:#E1E4E8">,  </span><span style="color:#6A737D"># 2% increase per year</span></span>
+<span class="line"><span style="color:#FFAB70">    electricity_price_increase_rate</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.01</span><span style="color:#6A737D">   # 1% increase per year</span></span>
+<span class="line"><span style="color:#E1E4E8">)</span></span></code></pre>
+<p>Then we may initiate the model and print the initial and final annual costs. The code is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#E1E4E8">la_financial_model.plot_costs(</span><span style="color:#79B8FF">20</span><span style="color:#E1E4E8">) </span><span style="color:#6A737D"># Project costs for the next 20 years</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Initial annual costs: $</span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">la_financial_model.project_costs(</span><span style="color:#79B8FF">20</span><span style="color:#E1E4E8">)[</span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Final annual costs: $</span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">la_financial_model.project_costs(</span><span style="color:#79B8FF">20</span><span style="color:#E1E4E8">)[</span><span style="color:#F97583">-</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span></code></pre>
+<p>The figure is as follows:</p>
+<span class="small archived-file" style="display:inline-block;max-width:100%;overflow-wrap:anywhere;white-space:normal;padding:.5em 0"><strong>Projected Annual Costs for Bus Fleet Transition in Los Angeles</strong> · This file is unavailable on the former public site. <span style="font-family:monospace">skcKenneth.github.io/ScienceProject/HiMCM2023/ProblemB/ProjectedAnnualCostsforBusFleetTransition.png</span></span>
+<p>And the output is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Initial annual costs: $179,059,726</span></span>
+<span class="line"><span>Final annual costs: $129,601,013</span></span></code></pre>
+<p>We may see that since we consider the external funding, the final annual costs are lower than the initial annual costs. The model is working as expected. Another reason is that the e-bus cost decreases over time, which also contributes to the lower final annual costs. For a better and comprehensive model, one may consider changing fuel/electricity prices, infrastructure costs spread over time, and maintenance cost differences between diesel and e-buses.</p>
+<h2 id="transitioning-to-an-all-electric-fleet">Transitioning to an All-Electric Fleet</h2>
+<p>The next step is to develop a 10-year roadmap for transitioning to an all-electric bus fleet. We are going to define a class called <code>EBusTransitionRoadmap</code> that will contain the necessary functions to craft a 10-year roadmap for transitioning to an all-electric bus fleet. The code is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">class</span><span style="color:#B392F0"> EBusTransitionRoadmap</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#79B8FF"> __init__</span><span style="color:#E1E4E8">(self, name, num_buses, avg_daily_miles,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 initial_diesel_co2_per_mile, initial_ebus_co2_per_mile,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 diesel_efficiency_improvement, ebus_efficiency_improvement,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 grid_cleanliness_improvement, manufacturing_emissions_diesel,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 manufacturing_emissions_ebus, disposal_emissions_diesel,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 disposal_emissions_ebus, bus_lifespan_years,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 initial_diesel_bus_cost, initial_ebus_cost,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 initial_diesel_fuel_cost, initial_electricity_cost,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 diesel_maintenance_cost, ebus_maintenance_cost,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 charging_infrastructure_cost, external_funding_percent,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 ebus_cost_decrease_rate, battery_cost_decrease_rate,</span></span>
+<span class="line"><span style="color:#E1E4E8">                 diesel_fuel_price_increase_rate, electricity_price_increase_rate):</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D">        # Ecological parameters</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.name </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> name</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> num_buses</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.avg_daily_miles </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> avg_daily_miles</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_diesel_co2_per_mile </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_diesel_co2_per_mile</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_ebus_co2_per_mile </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_ebus_co2_per_mile</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.diesel_efficiency_improvement </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_efficiency_improvement</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.ebus_efficiency_improvement </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebus_efficiency_improvement</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.grid_cleanliness_improvement </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> grid_cleanliness_improvement</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.manufacturing_emissions_diesel </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> manufacturing_emissions_diesel</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.manufacturing_emissions_ebus </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> manufacturing_emissions_ebus</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.disposal_emissions_diesel </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> disposal_emissions_diesel</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.disposal_emissions_ebus </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> disposal_emissions_ebus</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.bus_lifespan_years </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> bus_lifespan_years</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#6A737D">        # Financial parameters</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_diesel_bus_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_diesel_bus_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_ebus_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_ebus_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_diesel_fuel_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_diesel_fuel_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.initial_electricity_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> initial_electricity_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.diesel_maintenance_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_maintenance_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.ebus_maintenance_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebus_maintenance_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.charging_infrastructure_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> charging_infrastructure_cost</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.external_funding_percent </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> min</span><span style="color:#E1E4E8">(external_funding_percent, </span><span style="color:#79B8FF">0.5</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.ebus_cost_decrease_rate </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebus_cost_decrease_rate</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.battery_cost_decrease_rate </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> battery_cost_decrease_rate</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.diesel_fuel_price_increase_rate </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_fuel_price_increase_rate</span></span>
+<span class="line"><span style="color:#79B8FF">        self</span><span style="color:#E1E4E8">.electricity_price_increase_rate </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> electricity_price_increase_rate</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> adoption_rate</span><span style="color:#E1E4E8">(self, year, transition_midpoint</span><span style="color:#F97583">=</span><span style="color:#79B8FF">5</span><span style="color:#E1E4E8">, transition_steepness</span><span style="color:#F97583">=</span><span style="color:#79B8FF">0.8</span><span style="color:#E1E4E8">):</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> logistic.cdf(year, </span><span style="color:#FFAB70">loc</span><span style="color:#F97583">=</span><span style="color:#E1E4E8">transition_midpoint, </span><span style="color:#FFAB70">scale</span><span style="color:#F97583">=</span><span style="color:#79B8FF">1</span><span style="color:#F97583">/</span><span style="color:#E1E4E8">transition_steepness)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> calculate_annual_emissions</span><span style="color:#E1E4E8">(self, year):</span></span>
+<span class="line"><span style="color:#E1E4E8">        percent_electric </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.adoption_rate(year)</span></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_buses </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#E1E4E8"> percent_electric)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebuses </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> percent_electric</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        annual_miles </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.avg_daily_miles </span><span style="color:#F97583">*</span><span style="color:#79B8FF"> 365</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_co2_per_mile </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_diesel_co2_per_mile </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.diesel_efficiency_improvement) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebus_co2_per_mile </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_ebus_co2_per_mile </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.ebus_efficiency_improvement) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.grid_cleanliness_improvement) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_emissions </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> annual_miles </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> diesel_co2_per_mile</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebus_emissions </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebuses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> annual_miles </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> ebus_co2_per_mile</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        lifecycle_emissions </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.manufacturing_emissions_diesel </span><span style="color:#F97583">+</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.disposal_emissions_diesel) </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (diesel_buses </span><span style="color:#F97583">/</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.bus_lifespan_years) </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> \</span></span>
+<span class="line"><span style="color:#E1E4E8">                              (</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.manufacturing_emissions_ebus </span><span style="color:#F97583">+</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.disposal_emissions_ebus) </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (ebuses </span><span style="color:#F97583">/</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.bus_lifespan_years)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> diesel_emissions </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> ebus_emissions </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> lifecycle_emissions</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> ebus_cost</span><span style="color:#E1E4E8">(self, year):</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_ebus_cost </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.ebus_cost_decrease_rate) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> \</span></span>
+<span class="line"><span style="color:#E1E4E8">               (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.battery_cost_decrease_rate) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> calculate_transition_cost</span><span style="color:#E1E4E8">(self, year, total_years):</span></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_buses_replaced </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.adoption_rate(year) </span><span style="color:#F97583">-</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.adoption_rate(year </span><span style="color:#F97583">-</span><span style="color:#79B8FF"> 1</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebus_cost </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.ebus_cost(year)</span></span>
+<span class="line"><span style="color:#E1E4E8">        transition_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_buses_replaced </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (ebus_cost </span><span style="color:#F97583">-</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_diesel_bus_cost)</span></span>
+<span class="line"><span style="color:#E1E4E8">        infrastructure_cost </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.charging_infrastructure_cost </span><span style="color:#F97583">/</span><span style="color:#E1E4E8"> total_years</span></span>
+<span class="line"><span style="color:#E1E4E8">        total_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> transition_cost </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> infrastructure_cost</span></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> total_cost </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.external_funding_percent)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> calculate_operational_costs</span><span style="color:#E1E4E8">(self, year):</span></span>
+<span class="line"><span style="color:#E1E4E8">        percent_electric </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.adoption_rate(year)</span></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_buses </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> -</span><span style="color:#E1E4E8"> percent_electric)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebuses </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> percent_electric</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_fuel_cost </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_diesel_fuel_cost </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> +</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.diesel_fuel_price_increase_rate) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"><span style="color:#E1E4E8">        electricity_cost </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.initial_electricity_cost </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (</span><span style="color:#79B8FF">1</span><span style="color:#F97583"> +</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.electricity_price_increase_rate) </span><span style="color:#F97583">**</span><span style="color:#E1E4E8"> year</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        diesel_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> diesel_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (diesel_fuel_cost </span><span style="color:#F97583">+</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.diesel_maintenance_cost)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ebus_cost </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> ebuses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (electricity_cost </span><span style="color:#F97583">+</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.ebus_maintenance_cost)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> diesel_cost </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> ebus_cost</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> create_roadmap</span><span style="color:#E1E4E8">(self, years):</span></span>
+<span class="line"><span style="color:#E1E4E8">        emissions </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> [</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.calculate_annual_emissions(year) </span><span style="color:#F97583">for</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">in</span><span style="color:#79B8FF"> range</span><span style="color:#E1E4E8">(years)]</span></span>
+<span class="line"><span style="color:#E1E4E8">        transition_costs </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> [</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.calculate_transition_cost(year, years) </span><span style="color:#F97583">for</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">in</span><span style="color:#79B8FF"> range</span><span style="color:#E1E4E8">(years)]</span></span>
+<span class="line"><span style="color:#E1E4E8">        operational_costs </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> [</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.calculate_operational_costs(year) </span><span style="color:#F97583">for</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">in</span><span style="color:#79B8FF"> range</span><span style="color:#E1E4E8">(years)]</span></span>
+<span class="line"><span style="color:#E1E4E8">        total_costs </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> np.array(transition_costs) </span><span style="color:#F97583">+</span><span style="color:#E1E4E8"> np.array(operational_costs)</span></span>
+<span class="line"><span style="color:#E1E4E8">        percent_electric </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> [</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.adoption_rate(year) </span><span style="color:#F97583">for</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">in</span><span style="color:#79B8FF"> range</span><span style="color:#E1E4E8">(years)]</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> percent_electric, emissions, total_costs</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> plot_roadmap</span><span style="color:#E1E4E8">(self, years):</span></span>
+<span class="line"><span style="color:#E1E4E8">        percent_electric, emissions, costs </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.create_roadmap(years)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        fig, (ax1, ax2, ax3) </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> plt.subplots(</span><span style="color:#79B8FF">3</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">, </span><span style="color:#FFAB70">figsize</span><span style="color:#F97583">=</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">12</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">18</span><span style="color:#E1E4E8">))</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        ax1.plot(</span><span style="color:#79B8FF">range</span><span style="color:#E1E4E8">(years), percent_electric)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ax1.set_title(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"E-Bus Transition Roadmap for </span><span style="color:#79B8FF">{self</span><span style="color:#E1E4E8">.name</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ax1.set_ylabel(</span><span style="color:#9ECBFF">"Percent of Fleet Electric"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ax1.set_ylim(</span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ax1.grid(</span><span style="color:#79B8FF">True</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        ax2.plot(</span><span style="color:#79B8FF">range</span><span style="color:#E1E4E8">(years), costs)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ax2.set_ylabel(</span><span style="color:#9ECBFF">"Annual Cost ($)"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ax2.grid(</span><span style="color:#79B8FF">True</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        ax3.plot(</span><span style="color:#79B8FF">range</span><span style="color:#E1E4E8">(years), emissions)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ax3.set_xlabel(</span><span style="color:#9ECBFF">"Years"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ax3.set_ylabel(</span><span style="color:#9ECBFF">"Annual CO2 Emissions (kg)"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">        ax3.grid(</span><span style="color:#79B8FF">True</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        plt.tight_layout()</span></span>
+<span class="line"><span style="color:#E1E4E8">        plt.show()</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> create_actionable_roadmap</span><span style="color:#E1E4E8">(self, years):</span></span>
+<span class="line"><span style="color:#E1E4E8">        percent_electric, emissions, costs </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.create_roadmap(years)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">        actionable_roadmap </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> []</span></span>
+<span class="line"><span style="color:#F97583">        for</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">in</span><span style="color:#79B8FF"> range</span><span style="color:#E1E4E8">(years):</span></span>
+<span class="line"><span style="color:#E1E4E8">            new_ebuses </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> int</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">self</span><span style="color:#E1E4E8">.num_buses </span><span style="color:#F97583">*</span><span style="color:#E1E4E8"> (percent_electric[year] </span><span style="color:#F97583">-</span><span style="color:#E1E4E8"> (percent_electric[year</span><span style="color:#F97583">-</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">] </span><span style="color:#F97583">if</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">></span><span style="color:#79B8FF"> 0</span><span style="color:#F97583"> else</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">)))</span></span>
+<span class="line"><span style="color:#E1E4E8">            charging_stations </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> max</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">int</span><span style="color:#E1E4E8">(new_ebuses </span><span style="color:#F97583">*</span><span style="color:#79B8FF"> 0.2</span><span style="color:#E1E4E8">))  </span><span style="color:#6A737D"># Assume 1 station per 5 buses, minimum 1</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">            action_items </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> [</span></span>
+<span class="line"><span style="color:#F97583">                f</span><span style="color:#9ECBFF">"Purchase and deploy </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">new_ebuses</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF"> new electric buses"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#F97583">                f</span><span style="color:#9ECBFF">"Install </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">charging_stations</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF"> new charging stations"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#F97583">                f</span><span style="color:#9ECBFF">"Retire </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">new_ebuses</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF"> diesel buses"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#F97583">                f</span><span style="color:#9ECBFF">"Train </span><span style="color:#79B8FF">{max</span><span style="color:#E1E4E8">(</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">int</span><span style="color:#E1E4E8">(new_ebuses </span><span style="color:#F97583">*</span><span style="color:#79B8FF"> 0.5</span><span style="color:#E1E4E8">))</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF"> maintenance staff on e-bus technology"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#F97583">                f</span><span style="color:#9ECBFF">"Conduct public awareness campaign on benefits of e-buses"</span></span>
+<span class="line"><span style="color:#E1E4E8">            ]</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">            if</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">==</span><span style="color:#79B8FF"> 0</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#E1E4E8">                action_items.append(</span><span style="color:#9ECBFF">"Secure external funding and partnerships"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#E1E4E8">                action_items.append(</span><span style="color:#9ECBFF">"Develop detailed implementation plan"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#F97583">            elif</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">==</span><span style="color:#E1E4E8"> years </span><span style="color:#F97583">-</span><span style="color:#79B8FF"> 1</span><span style="color:#E1E4E8">:</span></span>
+<span class="line"><span style="color:#E1E4E8">                action_items.append(</span><span style="color:#9ECBFF">"Evaluate program success and plan for future improvements"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">            actionable_roadmap.append({</span></span>
+<span class="line"><span style="color:#9ECBFF">                "year"</span><span style="color:#E1E4E8">: year </span><span style="color:#F97583">+</span><span style="color:#79B8FF"> 1</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">                "percent_electric"</span><span style="color:#E1E4E8">: percent_electric[year],</span></span>
+<span class="line"><span style="color:#9ECBFF">                "emissions"</span><span style="color:#E1E4E8">: emissions[year],</span></span>
+<span class="line"><span style="color:#9ECBFF">                "costs"</span><span style="color:#E1E4E8">: costs[year],</span></span>
+<span class="line"><span style="color:#9ECBFF">                "action_items"</span><span style="color:#E1E4E8">: action_items</span></span>
+<span class="line"><span style="color:#E1E4E8">            })</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">        return</span><span style="color:#E1E4E8"> actionable_roadmap</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#F97583">    def</span><span style="color:#B392F0"> print_actionable_roadmap</span><span style="color:#E1E4E8">(self, years):</span></span>
+<span class="line"><span style="color:#E1E4E8">        roadmap </span><span style="color:#F97583">=</span><span style="color:#79B8FF"> self</span><span style="color:#E1E4E8">.create_actionable_roadmap(years)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#79B8FF">        print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"</span><span style="color:#79B8FF">\n</span><span style="color:#9ECBFF">Actionable 10-Year Roadmap for </span><span style="color:#79B8FF">{self</span><span style="color:#E1E4E8">.name</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">:"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#F97583">        for</span><span style="color:#E1E4E8"> year </span><span style="color:#F97583">in</span><span style="color:#E1E4E8"> roadmap:</span></span>
+<span class="line"><span style="color:#79B8FF">            print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"</span><span style="color:#79B8FF">\n</span><span style="color:#9ECBFF">Year </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">year[</span><span style="color:#9ECBFF">'year'</span><span style="color:#E1E4E8">]</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">:"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">            print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"  Percent of fleet electric: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">year[</span><span style="color:#9ECBFF">'percent_electric'</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:.2%</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">            print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"  Annual emissions: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">year[</span><span style="color:#9ECBFF">'emissions'</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF"> kg CO2"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">            print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"  Annual costs: $</span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">year[</span><span style="color:#9ECBFF">'costs'</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">            print</span><span style="color:#E1E4E8">(</span><span style="color:#9ECBFF">"  Action items:"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#F97583">            for</span><span style="color:#E1E4E8"> item </span><span style="color:#F97583">in</span><span style="color:#E1E4E8"> year[</span><span style="color:#9ECBFF">'action_items'</span><span style="color:#E1E4E8">]:</span></span>
+<span class="line"><span style="color:#79B8FF">                print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"    - </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">item</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span></code></pre>
+<p>Then we may establish the examples for Los Angeles, New York City, and Chicago. The code is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#6A737D"># Example usage for three cities</span></span>
+<span class="line"><span style="color:#E1E4E8">cities </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> [</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#9ECBFF">        "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Los Angeles"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "num_buses"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">2_500</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "avg_daily_miles"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">150</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_diesel_co2_per_mile"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">2.70</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_ebus_co2_per_mile"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">1.40</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "diesel_efficiency_improvement"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.01</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "ebus_efficiency_improvement"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.02</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "grid_cleanliness_improvement"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.03</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "manufacturing_emissions_diesel"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">100000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "manufacturing_emissions_ebus"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">150000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "disposal_emissions_diesel"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">20000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "disposal_emissions_ebus"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">30000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "bus_lifespan_years"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">12</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_diesel_bus_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">500000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_ebus_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">750000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_diesel_fuel_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">50000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_electricity_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">30000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "diesel_maintenance_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">20000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "ebus_maintenance_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">15000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "charging_infrastructure_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">50000000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "external_funding_percent"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.4</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "ebus_cost_decrease_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.03</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "battery_cost_decrease_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.05</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "diesel_fuel_price_increase_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.02</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "electricity_price_increase_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.01</span></span>
+<span class="line"><span style="color:#E1E4E8">    },</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#9ECBFF">        "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"New York City"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "num_buses"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">5_700</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "avg_daily_miles"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">130</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_diesel_co2_per_mile"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">2.70</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_ebus_co2_per_mile"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">1.2</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "diesel_efficiency_improvement"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.01</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "ebus_efficiency_improvement"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.02</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "grid_cleanliness_improvement"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.025</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "manufacturing_emissions_diesel"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">100000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "manufacturing_emissions_ebus"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">150000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "disposal_emissions_diesel"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">20000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "disposal_emissions_ebus"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">30000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "bus_lifespan_years"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">12</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_diesel_bus_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">500000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_ebus_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">750000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_diesel_fuel_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">55000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_electricity_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">35000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "diesel_maintenance_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">22000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "ebus_maintenance_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">16000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "charging_infrastructure_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">100000000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "external_funding_percent"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.45</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "ebus_cost_decrease_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.03</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "battery_cost_decrease_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.05</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "diesel_fuel_price_increase_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.02</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "electricity_price_increase_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.015</span></span>
+<span class="line"><span style="color:#E1E4E8">    },</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#9ECBFF">        "name"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Chicago"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "num_buses"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">1_800</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "avg_daily_miles"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">140</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_diesel_co2_per_mile"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">2.7</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_ebus_co2_per_mile"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">1.5</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "diesel_efficiency_improvement"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.01</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "ebus_efficiency_improvement"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.02</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "grid_cleanliness_improvement"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.02</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "manufacturing_emissions_diesel"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">100000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "manufacturing_emissions_ebus"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">150000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "disposal_emissions_diesel"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">20000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "disposal_emissions_ebus"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">30000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "bus_lifespan_years"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">12</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_diesel_bus_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">500000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_ebus_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">750000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_diesel_fuel_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">48000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "initial_electricity_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">28000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "diesel_maintenance_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">19000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "ebus_maintenance_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">14000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "charging_infrastructure_cost"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">40000000</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "external_funding_percent"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.35</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "ebus_cost_decrease_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.03</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "battery_cost_decrease_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.05</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "diesel_fuel_price_increase_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.02</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#9ECBFF">        "electricity_price_increase_rate"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">0.01</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#E1E4E8">]</span></span></code></pre>
+<p>Then we may initiate the model and print the actionable roadmap for each city. The code is as follows:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="python"><code><span class="line"><span style="color:#F97583">for</span><span style="color:#E1E4E8"> city_data </span><span style="color:#F97583">in</span><span style="color:#E1E4E8"> cities:</span></span>
+<span class="line"><span style="color:#E1E4E8">    model </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> EBusTransitionRoadmap(</span><span style="color:#F97583">**</span><span style="color:#E1E4E8">city_data)</span></span>
+<span class="line"><span style="color:#E1E4E8">    model.plot_roadmap(</span><span style="color:#79B8FF">10</span><span style="color:#E1E4E8">)  </span><span style="color:#6A737D"># 10-year roadmap</span></span>
+<span class="line"><span style="color:#E1E4E8">    model.print_actionable_roadmap(</span><span style="color:#79B8FF">10</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"></span>
+<span class="line"><span style="color:#E1E4E8">    percent_electric, emissions, costs </span><span style="color:#F97583">=</span><span style="color:#E1E4E8"> model.create_roadmap(</span><span style="color:#79B8FF">10</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"</span><span style="color:#79B8FF">\n</span><span style="color:#9ECBFF">Roadmap for </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">city_data[</span><span style="color:#9ECBFF">'name'</span><span style="color:#E1E4E8">]</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">:"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Initial percent electric: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">percent_electric[</span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:.2%</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Final percent electric: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">percent_electric[</span><span style="color:#F97583">-</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:.2%</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Initial annual emissions: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">emissions[</span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF"> kg CO2"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Final annual emissions: </span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">emissions[</span><span style="color:#F97583">-</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF"> kg CO2"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Initial annual costs: $</span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">costs[</span><span style="color:#79B8FF">0</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span>
+<span class="line"><span style="color:#79B8FF">    print</span><span style="color:#E1E4E8">(</span><span style="color:#F97583">f</span><span style="color:#9ECBFF">"Final annual costs: $</span><span style="color:#79B8FF">{</span><span style="color:#E1E4E8">costs[</span><span style="color:#F97583">-</span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">]</span><span style="color:#F97583">:,.0f</span><span style="color:#79B8FF">}</span><span style="color:#9ECBFF">"</span><span style="color:#E1E4E8">)</span></span></code></pre>
+<p>Then we may have the corresponding results for each city. First and foremost, we have the actionable roadmap for Los Angeles.</p>
+<span class="small archived-file" style="display:inline-block;max-width:100%;overflow-wrap:anywhere;white-space:normal;padding:.5em 0"><strong>E-Bus Transition Roadmap for Los Angeles</strong> · This file is unavailable on the former public site. <span style="font-family:monospace">skcKenneth.github.io/ScienceProject/HiMCM2023/ProblemB/E-BusTransitionRoadmapforLA.png</span></span>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Actionable 10-Year Roadmap for Los Angeles:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 1:</span></span>
+<span class="line"><span>  Percent of fleet electric: 1.80%</span></span>
+<span class="line"><span>  Annual emissions: 391,586,906 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $180,559,726</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 44 new electric buses</span></span>
+<span class="line"><span>    - Install 8 new charging stations</span></span>
+<span class="line"><span>    - Retire 44 diesel buses</span></span>
+<span class="line"><span>    - Train 22 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span>    - Secure external funding and partnerships</span></span>
+<span class="line"><span>    - Develop detailed implementation plan</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 2:</span></span>
+<span class="line"><span>  Percent of fleet electric: 3.92%</span></span>
+<span class="line"><span>  Annual emissions: 384,161,384 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $184,055,504</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 52 new electric buses</span></span>
+<span class="line"><span>    - Install 10 new charging stations</span></span>
+<span class="line"><span>    - Retire 52 diesel buses</span></span>
+<span class="line"><span>    - Train 26 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 3:</span></span>
+<span class="line"><span>  Percent of fleet electric: 8.32%</span></span>
+<span class="line"><span>  Annual emissions: 372,524,223 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $186,592,030</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 110 new electric buses</span></span>
+<span class="line"><span>    - Install 22 new charging stations</span></span>
+<span class="line"><span>    - Retire 110 diesel buses</span></span>
+<span class="line"><span>    - Train 55 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 4:</span></span>
+<span class="line"><span>  Percent of fleet electric: 16.80%</span></span>
+<span class="line"><span>  Annual emissions: 353,100,796 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $185,300,622</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 212 new electric buses</span></span>
+<span class="line"><span>    - Install 42 new charging stations</span></span>
+<span class="line"><span>    - Retire 212 diesel buses</span></span>
+<span class="line"><span>    - Train 106 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 5:</span></span>
+<span class="line"><span>  Percent of fleet electric: 31.00%</span></span>
+<span class="line"><span>  Annual emissions: 322,327,511 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $175,371,699</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 355 new electric buses</span></span>
+<span class="line"><span>    - Install 71 new charging stations</span></span>
+<span class="line"><span>    - Retire 355 diesel buses</span></span>
+<span class="line"><span>    - Train 177 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 6:</span></span>
+<span class="line"><span>  Percent of fleet electric: 50.00%</span></span>
+<span class="line"><span>  Annual emissions: 281,347,432 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $154,698,884</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 474 new electric buses</span></span>
+<span class="line"><span>    - Install 94 new charging stations</span></span>
+<span class="line"><span>    - Retire 474 diesel buses</span></span>
+<span class="line"><span>    - Train 237 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 7:</span></span>
+<span class="line"><span>  Percent of fleet electric: 69.00%</span></span>
+<span class="line"><span>  Annual emissions: 239,053,704 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $131,332,371</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 474 new electric buses</span></span>
+<span class="line"><span>    - Install 94 new charging stations</span></span>
+<span class="line"><span>    - Retire 474 diesel buses</span></span>
+<span class="line"><span>    - Train 237 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 8:</span></span>
+<span class="line"><span>  Percent of fleet electric: 83.20%</span></span>
+<span class="line"><span>  Annual emissions: 205,095,517 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $117,255,263</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 355 new electric buses</span></span>
+<span class="line"><span>    - Install 71 new charging stations</span></span>
+<span class="line"><span>    - Retire 355 diesel buses</span></span>
+<span class="line"><span>    - Train 177 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 9:</span></span>
+<span class="line"><span>  Percent of fleet electric: 91.68%</span></span>
+<span class="line"><span>  Annual emissions: 181,967,792 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $114,182,249</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 212 new electric buses</span></span>
+<span class="line"><span>    - Install 42 new charging stations</span></span>
+<span class="line"><span>    - Retire 212 diesel buses</span></span>
+<span class="line"><span>    - Train 106 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 10:</span></span>
+<span class="line"><span>  Percent of fleet electric: 96.08%</span></span>
+<span class="line"><span>  Annual emissions: 166,935,555 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $116,369,897</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 110 new electric buses</span></span>
+<span class="line"><span>    - Install 22 new charging stations</span></span>
+<span class="line"><span>    - Retire 110 diesel buses</span></span>
+<span class="line"><span>    - Train 55 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span>    - Evaluate program success and plan for future improvements</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Roadmap for Los Angeles:</span></span>
+<span class="line"><span>Initial percent electric: 1.80%</span></span>
+<span class="line"><span>Final percent electric: 96.08%</span></span>
+<span class="line"><span>Initial annual emissions: 391,586,906 kg CO2</span></span>
+<span class="line"><span>Final annual emissions: 166,935,555 kg CO2</span></span>
+<span class="line"><span>Initial annual costs: $180,559,726</span></span>
+<span class="line"><span>Final annual costs: $116,369,897</span></span></code></pre>
+<p>For New York City, we may have</p>
+<span class="small archived-file" style="display:inline-block;max-width:100%;overflow-wrap:anywhere;white-space:normal;padding:.5em 0"><strong>E-Bus Transition Roadmap for New York City</strong> · This file is unavailable on the former public site. <span style="font-family:monospace">skcKenneth.github.io/ScienceProject/HiMCM2023/ProblemB/E-BusTransitionRoadmapforNYC.png</span></span>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Actionable 10-Year Roadmap for New York City:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 1:</span></span>
+<span class="line"><span>  Percent of fleet electric: 1.80%</span></span>
+<span class="line"><span>  Annual emissions: 780,471,147 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $449,433,721</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 102 new electric buses</span></span>
+<span class="line"><span>    - Install 20 new charging stations</span></span>
+<span class="line"><span>    - Retire 102 diesel buses</span></span>
+<span class="line"><span>    - Train 51 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span>    - Secure external funding and partnerships</span></span>
+<span class="line"><span>    - Develop detailed implementation plan</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 2:</span></span>
+<span class="line"><span>  Percent of fleet electric: 3.92%</span></span>
+<span class="line"><span>  Annual emissions: 764,900,078 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $457,427,549</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 120 new electric buses</span></span>
+<span class="line"><span>    - Install 24 new charging stations</span></span>
+<span class="line"><span>    - Retire 120 diesel buses</span></span>
+<span class="line"><span>    - Train 60 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 3:</span></span>
+<span class="line"><span>  Percent of fleet electric: 8.32%</span></span>
+<span class="line"><span>  Annual emissions: 740,210,512 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $463,070,386</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 250 new electric buses</span></span>
+<span class="line"><span>    - Install 50 new charging stations</span></span>
+<span class="line"><span>    - Retire 250 diesel buses</span></span>
+<span class="line"><span>    - Train 125 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 4:</span></span>
+<span class="line"><span>  Percent of fleet electric: 16.80%</span></span>
+<span class="line"><span>  Annual emissions: 698,888,037 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $460,099,846</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 483 new electric buses</span></span>
+<span class="line"><span>    - Install 96 new charging stations</span></span>
+<span class="line"><span>    - Retire 483 diesel buses</span></span>
+<span class="line"><span>    - Train 241 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 5:</span></span>
+<span class="line"><span>  Percent of fleet electric: 31.00%</span></span>
+<span class="line"><span>  Annual emissions: 633,710,521 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $438,252,057</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 809 new electric buses</span></span>
+<span class="line"><span>    - Install 161 new charging stations</span></span>
+<span class="line"><span>    - Retire 809 diesel buses</span></span>
+<span class="line"><span>    - Train 404 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 6:</span></span>
+<span class="line"><span>  Percent of fleet electric: 50.00%</span></span>
+<span class="line"><span>  Annual emissions: 547,728,461 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $393,343,446</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 1082 new electric buses</span></span>
+<span class="line"><span>    - Install 216 new charging stations</span></span>
+<span class="line"><span>    - Retire 1082 diesel buses</span></span>
+<span class="line"><span>    - Train 541 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 7:</span></span>
+<span class="line"><span>  Percent of fleet electric: 69.00%</span></span>
+<span class="line"><span>  Annual emissions: 460,229,003 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $342,990,874</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 1082 new electric buses</span></span>
+<span class="line"><span>    - Install 216 new charging stations</span></span>
+<span class="line"><span>    - Retire 1082 diesel buses</span></span>
+<span class="line"><span>    - Train 541 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 8:</span></span>
+<span class="line"><span>  Percent of fleet electric: 83.20%</span></span>
+<span class="line"><span>  Annual emissions: 391,402,661 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $312,950,884</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 809 new electric buses</span></span>
+<span class="line"><span>    - Install 161 new charging stations</span></span>
+<span class="line"><span>    - Retire 809 diesel buses</span></span>
+<span class="line"><span>    - Train 404 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 9:</span></span>
+<span class="line"><span>  Percent of fleet electric: 91.68%</span></span>
+<span class="line"><span>  Annual emissions: 345,915,034 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $306,882,481</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 483 new electric buses</span></span>
+<span class="line"><span>    - Install 96 new charging stations</span></span>
+<span class="line"><span>    - Retire 483 diesel buses</span></span>
+<span class="line"><span>    - Train 241 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 10:</span></span>
+<span class="line"><span>  Percent of fleet electric: 96.08%</span></span>
+<span class="line"><span>  Annual emissions: 317,533,522 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $312,481,564</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 250 new electric buses</span></span>
+<span class="line"><span>    - Install 50 new charging stations</span></span>
+<span class="line"><span>    - Retire 250 diesel buses</span></span>
+<span class="line"><span>    - Train 125 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span>    - Evaluate program success and plan for future improvements</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Roadmap for New York City:</span></span>
+<span class="line"><span>Initial percent electric: 1.80%</span></span>
+<span class="line"><span>Final percent electric: 96.08%</span></span>
+<span class="line"><span>Initial annual emissions: 780,471,147 kg CO2</span></span>
+<span class="line"><span>Final annual emissions: 317,533,522 kg CO2</span></span>
+<span class="line"><span>Initial annual costs: $449,433,721</span></span>
+<span class="line"><span>Final annual costs: $312,481,564</span></span></code></pre>
+<p>Finally for Chicago, we may have</p>
+<span class="small archived-file" style="display:inline-block;max-width:100%;overflow-wrap:anywhere;white-space:normal;padding:.5em 0"><strong>E-Bus Transition Roadmap for Chicago</strong> · This file is unavailable on the former public site. <span style="font-family:monospace">skcKenneth.github.io/ScienceProject/HiMCM2023/ProblemB/E-BusTransitionRoadmapforChicago.png</span></span>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word;" tabindex="0" data-language="plaintext"><code><span class="line"><span>Actionable 10-Year Roadmap for Chicago:</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 1:</span></span>
+<span class="line"><span>  Percent of fleet electric: 1.80%</span></span>
+<span class="line"><span>  Annual emissions: 264,522,630 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $125,264,035</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 32 new electric buses</span></span>
+<span class="line"><span>    - Install 6 new charging stations</span></span>
+<span class="line"><span>    - Retire 32 diesel buses</span></span>
+<span class="line"><span>    - Train 16 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span>    - Secure external funding and partnerships</span></span>
+<span class="line"><span>    - Develop detailed implementation plan</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 2:</span></span>
+<span class="line"><span>  Percent of fleet electric: 3.92%</span></span>
+<span class="line"><span>  Annual emissions: 259,775,356 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $127,853,687</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 38 new electric buses</span></span>
+<span class="line"><span>    - Install 7 new charging stations</span></span>
+<span class="line"><span>    - Retire 38 diesel buses</span></span>
+<span class="line"><span>    - Train 19 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 3:</span></span>
+<span class="line"><span>  Percent of fleet electric: 8.32%</span></span>
+<span class="line"><span>  Annual emissions: 252,492,394 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $129,788,998</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 79 new electric buses</span></span>
+<span class="line"><span>    - Install 15 new charging stations</span></span>
+<span class="line"><span>    - Retire 79 diesel buses</span></span>
+<span class="line"><span>    - Train 39 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 4:</span></span>
+<span class="line"><span>  Percent of fleet electric: 16.80%</span></span>
+<span class="line"><span>  Annual emissions: 240,533,859 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $128,917,907</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 152 new electric buses</span></span>
+<span class="line"><span>    - Install 30 new charging stations</span></span>
+<span class="line"><span>    - Retire 152 diesel buses</span></span>
+<span class="line"><span>    - Train 76 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 5:</span></span>
+<span class="line"><span>  Percent of fleet electric: 31.00%</span></span>
+<span class="line"><span>  Annual emissions: 221,781,389 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $121,579,232</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 255 new electric buses</span></span>
+<span class="line"><span>    - Install 51 new charging stations</span></span>
+<span class="line"><span>    - Retire 255 diesel buses</span></span>
+<span class="line"><span>    - Train 127 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 6:</span></span>
+<span class="line"><span>  Percent of fleet electric: 50.00%</span></span>
+<span class="line"><span>  Annual emissions: 196,953,055 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $106,115,891</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 341 new electric buses</span></span>
+<span class="line"><span>    - Install 68 new charging stations</span></span>
+<span class="line"><span>    - Retire 341 diesel buses</span></span>
+<span class="line"><span>    - Train 170 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 7:</span></span>
+<span class="line"><span>  Percent of fleet electric: 69.00%</span></span>
+<span class="line"><span>  Annual emissions: 171,399,434 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $88,608,669</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 341 new electric buses</span></span>
+<span class="line"><span>    - Install 68 new charging stations</span></span>
+<span class="line"><span>    - Retire 341 diesel buses</span></span>
+<span class="line"><span>    - Train 170 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 8:</span></span>
+<span class="line"><span>  Percent of fleet electric: 83.20%</span></span>
+<span class="line"><span>  Annual emissions: 150,884,913 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $78,175,790</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 255 new electric buses</span></span>
+<span class="line"><span>    - Install 51 new charging stations</span></span>
+<span class="line"><span>    - Retire 255 diesel buses</span></span>
+<span class="line"><span>    - Train 127 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 9:</span></span>
+<span class="line"><span>  Percent of fleet electric: 91.68%</span></span>
+<span class="line"><span>  Annual emissions: 136,867,846 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $76,086,459</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 152 new electric buses</span></span>
+<span class="line"><span>    - Install 30 new charging stations</span></span>
+<span class="line"><span>    - Retire 152 diesel buses</span></span>
+<span class="line"><span>    - Train 76 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Year 10:</span></span>
+<span class="line"><span>  Percent of fleet electric: 96.08%</span></span>
+<span class="line"><span>  Annual emissions: 127,684,494 kg CO2</span></span>
+<span class="line"><span>  Annual costs: $77,917,704</span></span>
+<span class="line"><span>  Action items:</span></span>
+<span class="line"><span>    - Purchase and deploy 79 new electric buses</span></span>
+<span class="line"><span>    - Install 15 new charging stations</span></span>
+<span class="line"><span>    - Retire 79 diesel buses</span></span>
+<span class="line"><span>    - Train 39 maintenance staff on e-bus technology</span></span>
+<span class="line"><span>    - Conduct public awareness campaign on benefits of e-buses</span></span>
+<span class="line"><span>    - Evaluate program success and plan for future improvements</span></span>
+<span class="line"><span></span></span>
+<span class="line"><span>Roadmap for Chicago:</span></span>
+<span class="line"><span>Initial percent electric: 1.80%</span></span>
+<span class="line"><span>Final percent electric: 96.08%</span></span>
+<span class="line"><span>Initial annual emissions: 264,522,630 kg CO2</span></span>
+<span class="line"><span>Final annual emissions: 127,684,494 kg CO2</span></span>
+<span class="line"><span>Initial annual costs: $125,264,035</span></span>
+<span class="line"><span>Final annual costs: $77,917,704</span></span></code></pre>
+<h1 id="conclusion"><strong>Conclusion</strong></h1>
+<p>Our comprehensive analysis of the transition from diesel to electric buses in three major U.S. cities - Los Angeles, New York City, and Chicago - reveals several key insights and recommendations for urban transportation authorities:</p>
+<ul>
+<li>
+<p><strong>Environmental Impact:</strong> The transition to e-buses demonstrates significant potential for reducing CO2 emissions in all three cities. By the end of the 10-year period, each city is projected to achieve substantial reductions in annual emissions:</p>
+<ul>
+<li>
+<p>Los Angeles: More than <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn></mrow><annotation encoding="application/x-tex">50%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">50</span></span></span></span> reduction</p>
+</li>
+<li>
+<p>New York City: Around <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>55</mn><mo>−</mo><mn>65</mn></mrow><annotation encoding="application/x-tex">55-65%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">55</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">65</span></span></span></span> reduction</p>
+</li>
+<li>
+<p>Chicago: About <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>50</mn><mo>−</mo><mn>60</mn></mrow><annotation encoding="application/x-tex">50-60%</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.7278em;vertical-align:-0.0833em;"></span><span class="mord">50</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">60</span></span></span></span> reduction</p>
+<p>These reductions highlight the critical role that e-bus adoption can play in cities’ efforts to combat climate change and improve air quality.</p>
+</li>
+</ul>
+</li>
+<li>
+<p><strong>Financial Implications:</strong> While the initial years show higher costs due to the purchase of e-buses and installation of charging infrastructure, the long-term financial outlook is promising:</p>
+<ul>
+<li>By year 10, all cities are projected to see lower annual costs compared to their initial diesel fleet operations.</li>
+<li>The decreasing costs of e-buses and batteries, combined with lower operational and maintenance costs, contribute to long-term savings.</li>
+<li>External funding plays a crucial role in managing transition costs, emphasizing the importance of securing grants and partnerships.</li>
+</ul>
+</li>
+<li>
+<p><strong>Adoption Rates:</strong> The model predicts a non-linear adoption rate following an S-curve:</p>
+<ul>
+<li>Initial years show slower adoption as cities build infrastructure and overcome early challenges.</li>
+<li>Mid-period years see accelerated adoption as processes are streamlined and benefits become apparent.</li>
+<li>Later years show a slowdown as the transition nears completion. This pattern allows for a gradual, manageable transition that aligns with budget constraints and operational capacities.</li>
+</ul>
+</li>
+<li>
+<p><strong>City-Specific Considerations:</strong></p>
+<ul>
+<li>Los Angeles shows the fastest adoption rate, benefiting from higher external funding and a cleaner electricity grid.</li>
+<li>New York City faces the biggest challenge due to its large fleet size but also stands to make the largest absolute impact on emissions.</li>
+<li>Chicago’s moderate-sized fleet and funding level result in a balanced transition pace.</li>
+</ul>
+</li>
+<li>
+<p><strong>Key Recommendations:</strong></p>
+<ul>
+<li>Phased Implementation: Cities should follow a phased approach, starting with pilot programs and gradually scaling up. This allows for learning and adaptation.</li>
+<li>Secure Funding: Actively pursue external funding sources and partnerships to offset transition costs, especially in the early years.</li>
+<li>Infrastructure Development: Prioritize the development of charging infrastructure in parallel with bus acquisitions to ensure operational readiness.</li>
+<li>Workforce Training: Implement comprehensive training programs for maintenance staff to build necessary skills for e-bus fleets.</li>
+<li>Public Engagement: Conduct ongoing public awareness campaigns to build support and highlight the benefits of e-buses.</li>
+<li>Flexible Planning: Regularly review and adjust the transition plan based on technological advancements, changing costs, and operational experiences.</li>
+<li>Holistic Approach: Consider the transition as part of a broader sustainable transportation strategy, integrating it with other initiatives like renewable energy adoption and smart city technologies.</li>
+</ul>
+</li>
+<li>
+<p><strong>Future Considerations:</strong></p>
+<ul>
+<li>Monitor advancements in battery technology, which could further improve range and reduce costs.</li>
+<li>Consider the potential of hydrogen fuel cell buses as a complementary or alternative technology, especially for longer routes.</li>
+<li>Explore opportunities for using e-buses in vehicle-to-grid systems to support urban power grids.</li>
+</ul>
+</li>
+</ul>
+<p>In conclusion, the transition to e-buses presents a significant opportunity for cities to reduce their carbon footprint, improve air quality, and potentially realize long-term cost savings. While the transition poses challenges, particularly in the early years, a well-planned, phased approach can lead to substantial environmental and economic benefits. By following the roadmap and recommendations provided, cities can navigate this transition effectively, contributing to a more sustainable and livable urban future.</p></article><footer class="reader-article-footer" data-pagefind-ignore><div class="reader-mobile-sources"><div class="reader-topic-links"><a href="/educational-blog/topics/computation-code/">Computation &amp; code</a></div><p class="small">Evidence record: <strong>hi-mcm2023</strong> · Technical materials are maintained privately.</p><p class="small">Original Markdown: <code>_posts/2024-09-08-blog-post-1.md</code></p></div><div class="reader-tags"><p class="reader-toc-title">Explore these tags</p><div class="tag-list"><a class="tag" href="/educational-blog/writing/?q=Mathematical%20Modeling">Mathematical Modeling</a><a class="tag" href="/educational-blog/writing/?q=Logistics">Logistics</a><a class="tag" href="/educational-blog/writing/?q=Python">Python</a></div></div><div class="reader-inline-links"><a href="/educational-blog/writing/">← Back to all writing</a><a href="mailto:sokkincheng@gmail.com?subject=Article%20feedback%3A%20Charging%20Ahead%20with%20E-buses&amp;body=Charging%20Ahead%20with%20E-buses%0Ahttps%3A%2F%2Fskckenneth.github.io%2Fwriting%2F2024-09-08-blog-post-1%2F%0A%0AQuestion%20or%20suggestion%3A%0A">Report an error / ask a question</a></div><section class="reader-related" aria-labelledby="reader-related-title"><h2 id="reader-related-title">Read next</h2><div class="reader-card-grid"><article class="reader-card"><div class="reader-card-content"><p class="reader-card-meta"><span>Research Notes</span></p><h2 class="editorial-card-title"><a href="/research-blog/writing/a-ripple-that-fooled-the-average/">A ripple that fooled the average</a></h2><p class="reader-card-summary">A computer seems to find a steady answer. Why does discarding the first half of the run make it worse? Follow a ripple around a ring, then choose which readings to average.</p><p class="reader-card-meta"><time datetime="2026-12-18">18 Dec 2026</time><span>21 min read</span></p><div class="reader-topic-links"><a href="/educational-blog/topics/computation-code/">Computation &amp; code</a><a href="/educational-blog/topics/mathematical-thinking/">Mathematical thinking</a></div></div></article><article class="reader-card"><div class="reader-card-content"><p class="reader-card-meta"><span>Research Notes</span></p><h2 class="editorial-card-title"><a href="/research-blog/writing/when-sparsification-invents-a-turing-instability/">When Sparsification Invents a Turing Instability: Auditing a Spectral Certificate</a></h2><p class="reader-card-summary">A synthetic network experiment shows how edge sampling can create false linear-instability alarms, while a mathematically sound spectral certificate often cannot settle the original graph&#39;s verdict.</p><p class="reader-card-meta"><time datetime="2026-11-11">11 Nov 2026</time><span>9 min read</span></p><div class="reader-topic-links"><a href="/educational-blog/topics/dynamics-networks/">Dynamics &amp; networks</a><a href="/educational-blog/topics/risk-decisions/">Risk &amp; decisions</a></div></div></article><article class="reader-card"><div class="reader-card-content"><p class="reader-card-meta"><span>Research Notes</span></p><h2 class="editorial-card-title"><a href="/research-blog/writing/when-local-precision-hides-the-wrong-source/">When Local Precision Hides the Wrong Heat Source</a></h2><p class="reader-card-summary">A thermometer can be locally informative while leaving a distant heat-source explanation unresolved. A controlled heat-kernel study separates reflection symmetry, noisy classification and continuous inversion, then compares six ways of spending the same eight-reading budget.</p><p class="reader-card-meta"><time datetime="2026-10-25">25 Oct 2026</time><span>28 min read</span></p><div class="reader-topic-links"><a href="/educational-blog/topics/data-ai/">Data &amp; AI</a><a href="/educational-blog/topics/risk-decisions/">Risk &amp; decisions</a></div></div></article></div></section><nav aria-label="Article navigation" class="actions"><a class="button secondary" rel="prev" href="/educational-blog/writing/2024-08-31-blog-post-7/">← Dandelion Spread Analysis and Impact Factors for Other Invasive Species</a><a class="button secondary" rel="next" href="/educational-blog/writing/2024-09-14-blog-post-2/">Bottle Battles →</a></nav></footer></div><dialog class="reader-image-dialog" aria-label="Enlarged figure" data-pagefind-ignore><div class="reader-image-dialog-inner"><button class="button secondary" type="button" data-close-figure>Close figure <span aria-hidden="true">×</span></button><img alt=""><p class="reader-image-caption"></p><p class="small">Press Escape to close.</p></div></dialog></div><script type="module" src="/educational-blog/_astro/ArticleReader.astro_astro_type_script_index_0_lang.BzTLaIke.js"></script></main><footer class="site-footer kc-foot" data-pagefind-ignore><div class="kc-wrap">
+<div><strong>Kenneth Cheng</strong><span>Educational Blog</span></div>
+<div><a href="/">Site directory</a><a href="/educational-blog/rss.xml">RSS feed</a><a href="/rss.xml">Combined RSS</a></div>
+<div><a href="mailto:sokkincheng@gmail.com">Email</a><a href="https://github.com/skcKenneth">GitHub</a><a href="https://github.com/skcKenneth/educational-blog">Source</a></div>
+</div></footer><script type="module" src="/educational-blog/_astro/BaseLayout.astro_astro_type_script_index_0_lang.Bnvw3UKw.js"></script></body></html>
