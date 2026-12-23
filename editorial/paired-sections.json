@@ -1,0 +1,223 @@
+{
+  "2025-12-07-blog-post-1": [
+    {
+      "id": "paired-1",
+      "en": "heuristic-starter-pack-30-second-tour",
+      "zh-Hant": "三十秒啟發式工具箱"
+    },
+    {
+      "id": "paired-2",
+      "en": "where-heuristics-already-run-your-day",
+      "zh-Hant": "啟發式方法早已參與日常生活"
+    },
+    {
+      "id": "paired-3",
+      "en": "the-trap-of-straight-a-thinking",
+      "zh-Hant": "全取-a思維的陷阱"
+    },
+    {
+      "id": "paired-4",
+      "en": "enter-the-heuristic-the-smart-shortcut",
+      "zh-Hant": "啟發式方法聰明捷徑"
+    },
+    {
+      "id": "paired-5",
+      "en": "why-good-enough-is-actually-rational",
+      "zh-Hant": "為何足夠好可以很理性"
+    },
+    {
+      "id": "paired-6",
+      "en": "the-greedy-strategy",
+      "zh-Hant": "貪婪策略"
+    },
+    {
+      "id": "paired-7",
+      "en": "when-heuristics-backfire",
+      "zh-Hant": "啟發式方法何時反過來傷害決策"
+    },
+    {
+      "id": "paired-8",
+      "en": "guardrails-for-using-heuristics",
+      "zh-Hant": "使用啟發式方法的護欄"
+    },
+    {
+      "id": "paired-9",
+      "en": "mini-case-elevator-scheduling",
+      "zh-Hant": "小案例升降機排程"
+    },
+    {
+      "id": "paired-10",
+      "en": "your-turn-the-2-rule-challenge",
+      "zh-Hant": "兩條規則挑戰"
+    }
+  ],
+  "2025-12-07-blog-post-2": [
+    {
+      "id": "paired-1",
+      "en": "a-landscape-in-one-equation",
+      "zh-Hant": "一條方程中的地景"
+    },
+    {
+      "id": "paired-2",
+      "en": "vanilla-hill-climbing-a-quick-refresher",
+      "zh-Hant": "基本爬山法"
+    },
+    {
+      "id": "paired-3",
+      "en": "simulated-annealing-add-temperature-to-escape-traps",
+      "zh-Hant": "模擬退火加入溫度以逃離陷阱"
+    },
+    {
+      "id": "paired-4",
+      "en": "random-restarts-cheap-insurance",
+      "zh-Hant": "隨機重啟便宜的保險"
+    },
+    {
+      "id": "paired-5",
+      "en": "neighborhood-design-matters",
+      "zh-Hant": "鄰域設計很重要"
+    },
+    {
+      "id": "paired-6",
+      "en": "a-small-mountain-range-in-two-dimensions",
+      "zh-Hant": "二維小山脈"
+    },
+    {
+      "id": "paired-7",
+      "en": "when-to-use-what-math-forward-heuristics-at-a-glance",
+      "zh-Hant": "何時使用哪種方法"
+    },
+    {
+      "id": "paired-8",
+      "en": "closing-thought",
+      "zh-Hant": "結語"
+    }
+  ],
+  "2025-12-18-blog-post-3": [
+    {
+      "id": "paired-1",
+      "en": "a-morning-commute-of-ants",
+      "zh-Hant": "螞蟻的早上通勤"
+    },
+    {
+      "id": "paired-2",
+      "en": "a-classroom-story-the-group-project-that-actually-worked",
+      "zh-Hant": "一個真正成功的課室小組專案"
+    },
+    {
+      "id": "paired-3",
+      "en": "from-birds-to-particles-intuition-for-pso",
+      "zh-Hant": "由鳥群走到粒子pso-的直覺"
+    },
+    {
+      "id": "paired-4",
+      "en": "a-visual-walkthrough-pso-in-one-picture",
+      "zh-Hant": "一張圖中的-pso"
+    },
+    {
+      "id": "paired-5",
+      "en": "when-to-reach-for-swarms",
+      "zh-Hant": "何時使用群體方法"
+    },
+    {
+      "id": "paired-6",
+      "en": "comparing-local-annealing-and-swarm-heuristics",
+      "zh-Hant": "局部退火與群體方法比較"
+    },
+    {
+      "id": "paired-7",
+      "en": "a-mini-thought-experiment-tuning-a-robot",
+      "zh-Hant": "小型思想實驗調校機械人"
+    }
+  ],
+  "a-decision-that-survives-the-shift": [
+    {
+      "id": "paired-1",
+      "en": "nominal-robust-and-distributionally-robust-are-not-synonyms",
+      "zh-Hant": "名義穩健與分佈穩健並不是同義詞"
+    },
+    {
+      "id": "paired-2",
+      "en": "a-finite-capacity-problem",
+      "zh-Hant": "一個有限容量問題"
+    },
+    {
+      "id": "paired-3",
+      "en": "the-ambiguity-radius-is-a-scientific-parameter",
+      "zh-Hant": "模糊半徑是一個科學參數"
+    },
+    {
+      "id": "paired-4",
+      "en": "the-price-of-robustness-needs-two-ledgers",
+      "zh-Hant": "穩健性的代價需要兩本帳"
+    },
+    {
+      "id": "paired-5",
+      "en": "a-stronger-research-design",
+      "zh-Hant": "一個更強的研究設計"
+    },
+    {
+      "id": "paired-6",
+      "en": "what-the-model-leaves-out",
+      "zh-Hant": "模型遺漏了甚麼"
+    },
+    {
+      "id": "paired-7",
+      "en": "conclusion",
+      "zh-Hant": "結語"
+    },
+    {
+      "id": "paired-8",
+      "en": "references",
+      "zh-Hant": "參考文獻"
+    }
+  ],
+  "after-a-good-fit-what-to-measure": [
+    {
+      "id": "paired-1",
+      "en": "look-for-disagreement",
+      "zh-Hant": "找出解釋分歧的地方"
+    },
+    {
+      "id": "paired-2",
+      "en": "keep-the-diagnosis-specific",
+      "zh-Hant": "分清診斷支持甚麼"
+    }
+  ],
+  "choose-the-question-before-the-score": [
+    {
+      "id": "paired-1",
+      "en": "a-final-state-is-not-an-arrival-time",
+      "zh-Hant": "最終狀態不等於到達時間"
+    },
+    {
+      "id": "paired-2",
+      "en": "an-improved-average-can-leave-a-difficult-group-behind",
+      "zh-Hant": "平均改善困難群組仍可未過關"
+    }
+  ],
+  "climate-driven-dengue": [
+    {
+      "id": "paired-1",
+      "en": "a-small-mathematical-core",
+      "zh-Hant": "一個小而清楚的數學核心"
+    },
+    {
+      "id": "paired-2",
+      "en": "how-to-read-the-output",
+      "zh-Hant": "應該如何閱讀輸出"
+    }
+  ],
+  "keep-the-result-that-changes-the-question": [
+    {
+      "id": "paired-1",
+      "en": "separate-recovery-from-the-original-score",
+      "zh-Hant": "後來找到不等於原先已找到"
+    },
+    {
+      "id": "paired-2",
+      "en": "check-the-control-before-explaining-the-shift",
+      "zh-Hant": "先看控制再解釋轉移"
+    }
+  ]
+}

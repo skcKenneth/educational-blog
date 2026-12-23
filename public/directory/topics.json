@@ -1,0 +1,38 @@
+{
+  "site": "educational-blog",
+  "topics": {
+    "cities-engineering": [
+      1,
+      2
+    ],
+    "computation-code": [
+      2,
+      26
+    ],
+    "data-ai": [
+      2,
+      2
+    ],
+    "dynamics-networks": [
+      0,
+      3
+    ],
+    "life-environment": [
+      1,
+      2
+    ],
+    "mathematical-thinking": [
+      1,
+      0
+    ],
+    "risk-decisions": [
+      4,
+      5
+    ],
+    "teaching-research-practice": [
+      3,
+      0
+    ]
+  },
+  "version": 1
+}
